@@ -18,7 +18,7 @@ export function generateSEOMetadata({
   type = "website",
 }: SEOProps): Metadata {
   const siteName = "Poolux Lighting";
-  const baseUrl = "https://poolux-lighting.com";
+  const baseUrl = "https://100poollight.com";
 
   return {
     title: `${title} | ${siteName}`,
@@ -62,8 +62,8 @@ export function generateOrganizationSchema() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "Poolux Lighting",
-    url: "https://poolux-lighting.com",
-    logo: "https://poolux-lighting.com/images/logo.png",
+    url: "https://100poollight.com",
+    logo: "https://100poollight.com/images/logo.png",
     description:
       "Certified IP68 SS316L underwater lighting manufacturer for resort pools, marine infrastructures, and architectural water features.",
     address: {

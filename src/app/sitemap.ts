@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { getAllProducts, getAllBlogPosts } from "@/lib/data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://poolux-lighting.com";
+  const baseUrl = "https://100poollight.com";
   const now = new Date();
 
   const productPages = getAllProducts().map((product) => ({

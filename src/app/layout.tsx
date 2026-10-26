@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import "./globals.css";
+import GoogleAnalytics from './components/GoogleAnalytics';
 
 export const metadata: Metadata = {
+  verification: { google: "VpvZuxgZqJym24sD5I3EuUeQnAsGNTQyyYqEIjTc5D0" },
   title: {
     default: "Poolux Lighting | IP68 SS316L Commercial Underwater LED Systems",
     template: "%s | Poolux Lighting",
@@ -21,7 +23,7 @@ export const metadata: Metadata = {
     "12V pool light",
     "pool light wholesale",
   ],
-  metadataBase: new URL("https://poolux-lighting.com"),
+  metadataBase: new URL("https://100poollight.com"),
   openGraph: {
     type: "website",
     siteName: "Poolux Lighting",
@@ -51,6 +53,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="h-full antialiased dark">
       <body className="flex min-h-full flex-col bg-[#040D18] text-white">
+        <GoogleAnalytics />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

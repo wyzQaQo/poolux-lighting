@@ -63,11 +63,11 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     .slice(0, 3);
 
   const breadcrumbSchema = generateBreadcrumbSchema([
-    { name: "Home", url: "https://poolux-lighting.com" },
-    { name: "Blog", url: "https://poolux-lighting.com/blog" },
+    { name: "Home", url: "https://100poollight.com" },
+    { name: "Blog", url: "https://100poollight.com/blog" },
     {
       name: post.title,
-      url: `https://poolux-lighting.com/blog/${post.slug}`,
+      url: `https://100poollight.com/blog/${post.slug}`,
     },
   ]);
 

@@ -97,11 +97,11 @@ export default async function ProductPage({ params }: ProductPageProps) {
   });
   const faqSchema = generateFAQSchema(faqs);
   const breadcrumbSchema = generateBreadcrumbSchema([
-    { name: "Home", url: "https://poolux-lighting.com" },
-    { name: "Products", url: "https://poolux-lighting.com/products" },
+    { name: "Home", url: "https://100poollight.com" },
+    { name: "Products", url: "https://100poollight.com/products" },
     {
       name: product.name,
-      url: `https://poolux-lighting.com/products/${product.slug}`,
+      url: `https://100poollight.com/products/${product.slug}`,
     },
   ]);
 

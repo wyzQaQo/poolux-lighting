@@ -55,9 +55,9 @@ export default function InGroundPoolLightsPage() {
     <>
       <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFAQSchema(faqs)) }} />
       <Script id="breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
-        { name: "Home", url: "https://poolux-lighting.com" },
-        { name: "Products", url: "https://poolux-lighting.com/products" },
-        { name: "In-Ground Pool Lights", url: "https://poolux-lighting.com/products/in-ground-pool-lights" },
+        { name: "Home", url: "https://100poollight.com" },
+        { name: "Products", url: "https://100poollight.com/products" },
+        { name: "In-Ground Pool Lights", url: "https://100poollight.com/products/in-ground-pool-lights" },
       ])) }} />
       <div className="min-h-screen">
         {/* Header */}

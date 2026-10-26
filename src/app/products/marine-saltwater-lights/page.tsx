@@ -54,9 +54,9 @@ export default function MarineSaltwaterLightsPage() {
     <>
       <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFAQSchema(faqs)) }} />
       <Script id="breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
-        { name: "Home", url: "https://poolux-lighting.com" },
-        { name: "Products", url: "https://poolux-lighting.com/products" },
-        { name: "Marine & Saltwater-Grade Lights", url: "https://poolux-lighting.com/products/marine-saltwater-lights" },
+        { name: "Home", url: "https://100poollight.com" },
+        { name: "Products", url: "https://100poollight.com/products" },
+        { name: "Marine & Saltwater-Grade Lights", url: "https://100poollight.com/products/marine-saltwater-lights" },
       ])) }} />
       <div className="min-h-screen">
         <section className="border-b border-white/10 bg-[#0A1628]/50 py-20 pt-28">

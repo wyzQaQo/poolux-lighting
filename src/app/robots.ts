@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/api/", "/_next/"],
     },
-    sitemap: "https://poolux-lighting.com/sitemap.xml",
+    sitemap: "https://100poollight.com/sitemap.xml",
   };
 }
