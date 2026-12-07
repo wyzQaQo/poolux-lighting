@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SpotlightCard } from "@/components/shared/SpotlightCard";
 import { Badge } from "@/components/ui/badge";
+import { ProductImage } from "@/components/products/ProductImage";
 import { ArrowRight, Shield, Zap, Droplets } from "lucide-react";
 import type { Product } from "@/lib/types";
 
@@ -12,6 +13,15 @@ export function ProductCard({ product }: ProductCardProps) {
   return (
     <SpotlightCard className="group h-full rounded-2xl border border-white/10 bg-white/[0.02] transition-all hover:border-[#0EA5E9]/20">
       <Link href={`/products/${product.slug}`} className="flex h-full flex-col p-6">
+        {/* Product image (falls back to branded placeholder when the asset is absent) */}
+        <div className="relative mb-4 aspect-square overflow-hidden rounded-xl border border-white/10">
+          <ProductImage
+            src={product.images[0]}
+            alt={`${product.name} — ${product.tagline}`}
+            sizes="(max-width: 768px) 100vw, 50vw"
+          />
+        </div>
+
         {/* Key Spec Badges */}
         <div className="mb-4 flex flex-wrap gap-1.5">
           <Badge variant="secondary" className="border-[#0EA5E9]/20 bg-[#0EA5E9]/5 text-[#0EA5E9] text-[11px]">
