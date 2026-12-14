@@ -75,7 +75,8 @@ export function Header() {
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 md:px-8">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-2.5 group">
+        <Link href="/" className="flex items-center gap-2.5 group"><img src="/logo.svg" alt="Site logo" width={28} height={28} style={{width:28,height:28,marginRight:8,borderRadius:6}} data-site-logo />
+            
           <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-[#0EA5E9] to-[#38BDF8] shadow-lg shadow-[#0EA5E9]/25">
             <Zap className="h-5 w-5 text-white" />
           </div>

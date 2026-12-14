@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { HeroSection } from "@/components/home/HeroSection";
 import { CertificationsBar } from "@/components/home/CertificationsBar";
 import { ProductGrid } from "@/components/home/ProductGrid";
@@ -6,6 +7,23 @@ import { CTASection } from "@/components/home/CTASection";
 import { BlogPreview } from "@/components/home/BlogPreview";
 import Script from "next/script";
 import { generateOrganizationSchema, generateFAQSchema } from "@/components/layout/SEO";
+
+
+export const metadata: Metadata = {
+  title: "IP68 SS316L Pool Light Manufacturer | Commercial Underwater LED Systems",
+  description:
+    "Poolux manufactures IP68 SS316L commercial underwater LED systems for pools, fountains, and marine environments, with low-voltage options and DMX512 RGBW control.",
+  openGraph: {
+    title: "IP68 SS316L Pool Light Manufacturer | Poolux Lighting",
+    description:
+      "Commercial IP68 SS316L underwater LED systems for pool, fountain, and marine lighting projects.",
+  },
+  twitter: {
+    title: "IP68 SS316L Pool Light Manufacturer | Poolux Lighting",
+    description:
+      "Commercial IP68 SS316L underwater LED systems for pool, fountain, and marine lighting projects.",
+  },
+};
 
 const homeFaqs = [
   {

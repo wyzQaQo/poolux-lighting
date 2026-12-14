@@ -138,10 +138,10 @@ export function HeroSection() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-center text-4xl font-bold leading-tight tracking-tight text-white md:text-5xl lg:text-6xl xl:text-7xl"
           >
-            Certified IP68 SS316
+            IP68 SS316L Pool Light Manufacturer
             <br />
             <span className="bg-gradient-to-r from-[#0EA5E9] via-[#38BDF8] to-[#0EA5E9] bg-clip-text text-transparent">
-              Underwater Lighting Systems
+              Commercial Underwater LED Systems
             </span>
           </motion.h1>
 

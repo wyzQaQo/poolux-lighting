@@ -60,7 +60,9 @@ export function Footer() {
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="h-4 w-4 text-[#0EA5E9]" />
-                inquiry@poolux-lighting.com
+                <a href="mailto:sales@100poollight.com" className="hover:text-white">
+                  sales@100poollight.com
+                </a>
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="h-4 w-4 text-[#0EA5E9]" />

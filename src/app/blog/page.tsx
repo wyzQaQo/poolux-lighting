@@ -10,7 +10,7 @@ import { getAllBlogPosts } from "@/lib/data";
 import { generateFAQSchema } from "@/components/layout/SEO";
 
 export const metadata: Metadata = {
-  title: "Technical Blog | Pool Lighting Engineering & Safety Guides",
+  title: "Pool Lighting Blog | Engineering & Safety Guides",
   description:
     "Engineer-written guides on underwater lighting safety, corrosion prevention, DMX512 control, IP68 certification, and pool installation best practices. Updated monthly.",
   keywords: [
@@ -55,7 +55,7 @@ export default function BlogPage() {
               Technical Resources
             </span>
             <h1 className="text-3xl font-bold tracking-tight text-white md:text-5xl">
-              Engineering Blog
+              Pool Lighting Blog &amp; Engineering Guides
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/50 md:text-lg">
               No marketing fluff. Hard technical content on materials science,

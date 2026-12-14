@@ -6,7 +6,7 @@ import { generateFAQSchema } from "@/components/layout/SEO";
 import { Shield, Globe, Zap, Droplets, Anchor, ClipboardCheck } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Certifications | IP68 CE RoHS FCC UL ASTM B117 | Poolux Lighting",
+  title: "Pool Light Certifications | IP68 CE RoHS FCC UL ASTM B117 | Poolux",
   description:
     "Poolux Lighting certifications: CE, RoHS, FCC, IP68, UL Listed, and ASTM B117 salt-spray tested. Every underwater LED fixture is 100% individually tested before shipment.",
 };
@@ -42,7 +42,7 @@ export default function CertificatesPage() {
           <div className="mx-auto max-w-7xl px-4 md:px-8">
             <FadeContent>
               <span className="mb-3 inline-block rounded-full border border-[#0EA5E9]/30 bg-[#0EA5E9]/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-[#0EA5E9]">Compliance</span>
-              <h1 className="text-3xl font-bold text-white md:text-5xl">Certifications &amp; Compliance</h1>
+              <h1 className="text-3xl font-bold text-white md:text-5xl">Pool Light Certifications &amp; Compliance</h1>
               <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/50 md:text-lg">
                 Every Poolux underwater LED light is tested and certified to international standards. 100% unit-by-unit air-tightness + 48-hour submersion testing — not batch-sampled.
               </p>

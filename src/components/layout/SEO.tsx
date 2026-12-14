@@ -77,7 +77,7 @@ export function generateOrganizationSchema() {
       "@type": "ContactPoint",
       telephone: "+86-138-1234-5678",
       contactType: "sales",
-      email: "inquiry@poolux-lighting.com",
+      email: "sales@100poollight.com",
     },
   };
 }
@@ -85,7 +85,7 @@ export function generateOrganizationSchema() {
 export function generateProductSchema(product: {
   name: string;
   description: string;
-  image?: string;
+  image?: string | string[];
 }) {
   return {
     "@context": "https://schema.org",

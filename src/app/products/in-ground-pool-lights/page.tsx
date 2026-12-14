@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import Script from "next/script";
 import { FadeContent } from "@/components/shared/FadeContent";
@@ -82,6 +83,16 @@ export default function InGroundPoolLightsPage() {
                 Flush-mount and wall-mount LED pool lights engineered for infinity pools, resort swimming pools, and luxury residential installations.
                 Ultra-slim bezel, absolute IP68 waterproofing, and 12V/24V DC low-voltage safety — all in SS316L marine-grade stainless steel.
               </p>
+              <div className="relative mt-8 aspect-[16/9] w-full max-w-4xl overflow-hidden rounded-2xl border border-white/10">
+                <Image
+                  src="/images/products/in-ground-pool-lights-hero.jpg"
+                  alt="IP68 SS316L in-ground LED pool light installed in a mosaic-tiled swimming pool"
+                  fill
+                  priority
+                  sizes="(max-width: 768px) 100vw, 896px"
+                  className="object-cover"
+                />
+              </div>
             </FadeContent>
           </div>
         </section>

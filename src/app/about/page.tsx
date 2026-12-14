@@ -7,7 +7,7 @@ import { getCompanyInfo } from "@/lib/data";
 import { generateFAQSchema } from "@/components/layout/SEO";
 
 export const metadata: Metadata = {
-  title: "About Poolux | IP68 SS316L Underwater LED Manufacturer",
+  title: "Pool Light Manufacturer | About Poolux IP68 SS316L Underwater LEDs",
   description:
     "Poolux Lighting — 15+ years specializing in IP68 SS316L commercial underwater LED lighting. 100% factory air-tightness tested. 60+ countries served.",
 };
@@ -58,9 +58,9 @@ export default function AboutPage() {
               About Us
             </span>
             <h1 className="text-3xl font-bold tracking-tight text-white md:text-5xl">
-              Engineered to
+              Pool Light Manufacturer for
               <span className="bg-gradient-to-r from-[#0EA5E9] to-[#38BDF8] bg-clip-text text-transparent">
-                {" "}Never Fail Underwater
+                {" "}Commercial Underwater LED Systems
               </span>
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/50 md:text-lg">

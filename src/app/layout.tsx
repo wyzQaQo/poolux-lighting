@@ -7,11 +7,11 @@ import GoogleAnalytics from './components/GoogleAnalytics';
 export const metadata: Metadata = {
   verification: { google: "VpvZuxgZqJym24sD5I3EuUeQnAsGNTQyyYqEIjTc5D0" },
   title: {
-    default: "Poolux Lighting | IP68 SS316L Commercial Underwater LED Systems",
+    default: "Pool Light Manufacturer | IP68 SS316L Commercial Underwater LED",
     template: "%s | Poolux Lighting",
   },
   description:
-    "Certified IP68 SS316L underwater lighting manufacturer. Commercial pool lights, fountain lights, and marine-grade LED systems. 100% factory air-tightness tested. DMX512 RGBW. Wholesale factory-direct.",
+    "Poolux is an IP68 SS316L pool light manufacturer supplying commercial underwater LED systems for pools, fountains, and marine projects.",
   keywords: [
     "IP68 pool light",
     "SS316L underwater light",
@@ -27,16 +27,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "Poolux Lighting",
-    title: "Poolux Lighting | IP68 SS316L Commercial Underwater LED Systems",
+    title: "Pool Light Manufacturer | IP68 SS316L Commercial Underwater LED",
     description:
-      "Certified IP68 SS316L underwater lighting manufacturer. Commercial pool lights, fountain lights, and marine-grade LED systems.",
+      "IP68 SS316L commercial underwater LED systems for pool, fountain, and marine lighting projects.",
     images: [{ url: "/images/og-default.jpg", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Poolux Lighting | IP68 SS316L Commercial Underwater LED Systems",
+    title: "Pool Light Manufacturer | IP68 SS316L Commercial Underwater LED",
     description:
-      "Certified IP68 SS316L underwater lighting manufacturer. 100% factory air-tightness tested.",
+      "IP68 SS316L commercial underwater LED systems for pool, fountain, and marine lighting projects.",
     images: ["/images/og-default.jpg"],
   },
   robots: {

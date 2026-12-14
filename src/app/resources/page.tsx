@@ -7,7 +7,7 @@ import { generateFAQSchema } from "@/components/layout/SEO";
 import { FileText, Download, BookOpen, FileSpreadsheet, ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Resources | Wiring Diagrams & Installation Guides for Pool Lighting",
+  title: "Pool Light Installation Resources | Wiring Diagrams & Guides",
   description:
     "Download free wiring diagrams, transformer sizing guides, installation manuals, and technical datasheets for IP68 SS316L commercial underwater LED lighting systems.",
 };
@@ -70,7 +70,7 @@ export default function ResourcesPage() {
                 Technical Library
               </span>
               <h1 className="text-3xl font-bold text-white md:text-5xl">
-                Wiring Diagrams &amp;
+                Pool Light Installation Resources: Wiring Diagrams &amp;
                 <span className="bg-gradient-to-r from-[#0EA5E9] to-[#38BDF8] bg-clip-text text-transparent"> Installation Resources</span>
               </h1>
               <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/50 md:text-lg">

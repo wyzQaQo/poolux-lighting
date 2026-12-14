@@ -52,7 +52,7 @@ export default function ContactPage() {
               Get in Touch
             </span>
             <h1 className="text-3xl font-bold tracking-tight text-white md:text-5xl">
-              Request a Custom
+              Request a Custom Pool Lighting
               <span className="bg-gradient-to-r from-[#0EA5E9] to-[#38BDF8] bg-clip-text text-transparent">
                 {" "}Quote &amp; Wiring Diagram
               </span>
@@ -81,8 +81,8 @@ export default function ContactPage() {
                     {
                       icon: Mail,
                       label: "Email",
-                      value: "inquiry@poolux-lighting.com",
-                      href: "mailto:inquiry@poolux-lighting.com",
+                      value: "sales@100poollight.com",
+                      href: "mailto:sales@100poollight.com",
                     },
                     {
                       icon: Phone,

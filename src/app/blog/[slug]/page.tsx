@@ -95,7 +95,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     {
       question: "Where can I get a custom quote for commercial underwater LED lights?",
       answer:
-        "Submit your project details through our contact form at poolux-lighting.com/contact and our engineering team will provide a custom lighting layout, wiring diagram, transformer specification, and wholesale price within 24 hours. All IP68 SS316L fixtures are 100% air-tightness tested before shipment.",
+        "Submit your project details through our contact form at 100poollight.com/contact and our engineering team will provide a custom lighting layout, wiring diagram, transformer specification, and wholesale price within 24 hours. All IP68 SS316L fixtures are 100% air-tightness tested before shipment.",
     },
   ];
 

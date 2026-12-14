@@ -71,6 +71,10 @@
         "/images/products/plx-inground-pro-12w-01.jpg",
         "/images/products/plx-inground-pro-12w-02.jpg"
       ],
+      "imageAlts": [
+        "PLX InGround Pro 12W — IP68 SS316L in-ground LED pool light, round stainless steel LED array front view",
+        "PLX InGround Pro 12W — in-ground pool light bezel and LED lens close-up"
+      ],
       "applications": [
         "Infinity pools",
         "Resort swimming pools",
@@ -121,6 +125,10 @@
         "/images/products/plx-inground-slim-9w-01.jpg",
         "/images/products/plx-inground-slim-9w-02.jpg"
       ],
+      "imageAlts": [
+        "PLX InGround Slim 9W — compact IP68 SS316L in-ground LED pool light, recessed stainless steel fixture",
+        "PLX InGround Slim 9W — recessed stainless steel pool light housing and lens"
+      ],
       "applications": [
         "Medium swimming pools",
         "Spas & Jacuzzis",
@@ -168,8 +176,8 @@
         "certifications": ["CE", "RoHS", "FCC", "IP68"]
       },
       "images": [
-        "/images/products/plx-fountain-music-18w-01.jpg",
-        "/images/products/plx-fountain-music-18w-02.jpg"
+        "/images/products/plx-fountain-music-18w-01.webp",
+        "/images/products/plx-fountain-music-18w-02.webp"
       ],
       "applications": [
         "Musical fountains",
@@ -217,8 +225,8 @@
         "certifications": ["CE", "RoHS", "IP68"]
       },
       "images": [
-        "/images/products/plx-fountain-jet-6w-01.jpg",
-        "/images/products/plx-fountain-jet-6w-02.jpg"
+        "/images/products/plx-fountain-jet-6w-01.webp",
+        "/images/products/plx-fountain-jet-6w-02.webp"
       ],
       "applications": [
         "Garden streams",
@@ -267,8 +275,8 @@
         "certifications": ["CE", "RoHS", "FCC", "IP68", "UL Listed", "ASTM B117"]
       },
       "images": [
-        "/images/products/plx-marine-coastal-15w-01.jpg",
-        "/images/products/plx-marine-coastal-15w-02.jpg"
+        "/images/products/plx-marine-coastal-15w-01.webp",
+        "/images/products/plx-marine-coastal-15w-02.webp"
       ],
       "applications": [
         "Beachfront resort pools",
@@ -317,8 +325,8 @@
         "certifications": ["CE", "RoHS", "FCC", "IP68"]
       },
       "images": [
-        "/images/products/plx-marine-dock-10w-01.jpg",
-        "/images/products/plx-marine-dock-10w-02.jpg"
+        "/images/products/plx-marine-dock-10w-01.webp",
+        "/images/products/plx-marine-dock-10w-02.webp"
       ],
       "applications": [
         "Marina dock edges",
@@ -351,7 +359,7 @@
     "factorySize": "8,000 sqm",
     "annualCapacity": "500,000 units",
     "exports": "60+ countries",
-    "email": "inquiry@poolux-lighting.com",
+    "email": "sales@100poollight.com",
     "whatsapp": "+8613812345678",
     "address": "No. 88, LED Industrial Park, Zhongshan, Guangdong 528400, China"
   }

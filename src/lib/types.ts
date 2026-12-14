@@ -40,6 +40,7 @@ export interface Product {
     certifications: string[];
   };
   images: string[];
+  imageAlts?: string[];
   applications: string[];
   relatedProducts: string[];
   seo: {

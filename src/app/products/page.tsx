@@ -59,9 +59,9 @@ export default function ProductsPage() {
               Product Catalog
             </span>
             <h1 className="text-3xl font-bold tracking-tight text-white md:text-5xl">
-              IP68 SS316L Underwater
+              Commercial Underwater LED Lights for Pools & Fountains
               <span className="bg-gradient-to-r from-[#0EA5E9] to-[#38BDF8] bg-clip-text text-transparent">
-                {" "}LED Lighting Systems
+                {" "}IP68 SS316L Systems
               </span>
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/50 md:text-lg">

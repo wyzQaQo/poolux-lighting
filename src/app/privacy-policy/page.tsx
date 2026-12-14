@@ -23,7 +23,7 @@ const faqs = [
   {
     question: "How long is my data retained?",
     answer:
-      "Inquiry data is retained for 24 months to support ongoing project communication and warranty service. You may request deletion at any time by emailing inquiry@poolux-lighting.com.",
+      "Inquiry data is retained for 24 months to support ongoing project communication and warranty service. You may request deletion at any time by emailing sales@100poollight.com.",
   },
 ];
 
@@ -84,7 +84,7 @@ export default function PrivacyPolicyPage() {
                 <h2>5. Contact</h2>
                 <p>
                   For privacy-related inquiries, contact us at
-                  inquiry@poolux-lighting.com.
+                  sales@100poollight.com.
                 </p>
               </div>
             </FadeContent>

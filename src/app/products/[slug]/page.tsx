@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import Script from "next/script";
@@ -95,6 +96,16 @@ export default async function ProductPage({ params }: ProductPageProps) {
     description: product.description,
     image: product.images[0],
   });
+  const productImageSchema = product.images.map((image, index) => ({
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    contentUrl: `https://100poollight.com${image}`,
+    url: `https://100poollight.com${image}`,
+    name: `${product.name} product image ${index + 1}`,
+    caption: `${product.name} IP68 underwater LED pool light`,
+    width: 800,
+    height: 800,
+  }));
   const faqSchema = generateFAQSchema(faqs);
   const breadcrumbSchema = generateBreadcrumbSchema([
     { name: "Home", url: "https://100poollight.com" },
@@ -111,6 +122,11 @@ export default async function ProductPage({ params }: ProductPageProps) {
         id="product-schema"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
+      />
+      <Script
+        id="product-image-schema"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(productImageSchema) }}
       />
       <Script
         id="faq-schema"
@@ -215,23 +231,33 @@ export default async function ProductPage({ params }: ProductPageProps) {
                 </div>
               </FadeContent>
 
-              {/* Right - Product Image Placeholder */}
+              {/* Right - Product Image */}
               <FadeContent direction="right">
                 <div className="relative aspect-square overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#0A1628] to-[#0F1F3A]">
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <div className="text-center">
-                      <div className="mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-full bg-[#0EA5E9]/10">
-                        <Droplets className="h-10 w-10 text-[#0EA5E9]" />
-                      </div>
-                      <p className="text-sm text-white/30">
-                        {product.name}
-                        <br />
-                        <span className="text-xs">Product Image</span>
-                      </p>
-                    </div>
-                  </div>
-                  {/* Glow effect */}
+                  <Image
+                    src={product.images[0]}
+                    alt={product.imageAlts?.[0] ?? `${product.name} IP68 SS316L underwater LED pool light`}
+                    title={`${product.name} product image`}
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    className="object-contain p-6"
+                  />
                   <div className="absolute bottom-0 left-0 right-0 h-1/3 bg-gradient-to-t from-[#0EA5E9]/20 to-transparent" />
+                </div>
+                <div className="mt-4 grid grid-cols-2 gap-3">
+                  {product.images.map((image, index) => (
+                    <div key={image} className="relative aspect-square overflow-hidden rounded-xl border border-white/10 bg-white/[0.03]">
+                      <Image
+                        src={image}
+                        alt={product.imageAlts?.[index] ?? `${product.name} product detail ${index + 1}`}
+                        title={`${product.name} detail image ${index + 1}`}
+                        fill
+                        sizes="(max-width: 1024px) 50vw, 25vw"
+                        className="object-contain p-2"
+                      />
+                    </div>
+                  ))}
                 </div>
               </FadeContent>
             </div>

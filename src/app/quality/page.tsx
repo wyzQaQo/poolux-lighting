@@ -5,7 +5,7 @@ import { generateFAQSchema } from "@/components/layout/SEO";
 import { Shield, Droplets, Zap, Wrench, Microscope, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Quality Control | 100% IP68 Testing | Poolux Lighting",
+  title: "Pool Light Quality Control | 100% IP68 Testing | Poolux Lighting",
   description:
     "Poolux Lighting quality control: 100% unit-by-unit air-tightness testing, 48-hour submerged pressure testing, and ASTM B117 salt-spray validation for SS316L underwater LED lights.",
 };
@@ -65,7 +65,7 @@ export default function QualityPage() {
           <div className="mx-auto max-w-7xl px-4 md:px-8">
             <FadeContent>
               <span className="mb-3 inline-block rounded-full border border-[#10B981]/30 bg-[#10B981]/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-[#10B981]">Quality</span>
-              <h1 className="text-3xl font-bold text-white md:text-5xl">Quality Control</h1>
+              <h1 className="text-3xl font-bold text-white md:text-5xl">Pool Light Quality Control</h1>
               <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/50 md:text-lg">
                 We do not batch-sample. Every single Poolux underwater LED light is individually tested for air-tightness and
                 submerged for 48 hours at 2x rated depth before shipment. Warranty claim rate: under 0.3%.

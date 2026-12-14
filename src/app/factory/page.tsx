@@ -8,7 +8,7 @@ import { generateFAQSchema } from "@/components/layout/SEO";
 import { Factory, Cpu, Zap, TestTube, Package, ArrowRight, Send, Shield } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Factory Tour | 8,000 sqm IP68 Underwater LED Manufacturing | Poolux",
+  title: "Pool Light Factory | 8,000 sqm IP68 Underwater LED Manufacturing | Poolux",
   description:
     "Tour Poolux Lighting's 8,000 sqm manufacturing facility in Zhongshan, China. See our CNC machining, SMT assembly, epoxy potting, and 100% unit-by-unit IP68 testing lines.",
 };
@@ -43,7 +43,7 @@ export default function FactoryPage() {
           <div className="mx-auto max-w-7xl px-4 md:px-8">
             <FadeContent>
               <span className="mb-3 inline-block rounded-full border border-[#0EA5E9]/30 bg-[#0EA5E9]/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-[#0EA5E9]">Manufacturing</span>
-              <h1 className="text-3xl font-bold text-white md:text-5xl">Our Factory</h1>
+              <h1 className="text-3xl font-bold text-white md:text-5xl">Pool Light Factory in Zhongshan, China</h1>
               <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/50 md:text-lg">
                 8,000 sqm integrated manufacturing facility in Zhongshan, China — the global capital of LED lighting.
                 CNC machining, SMT assembly, epoxy potting, and IP68 testing under one roof.
