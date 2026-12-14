@@ -71,6 +71,10 @@
         "/images/products/plx-inground-pro-12w-01.jpg",
         "/images/products/plx-inground-pro-12w-02.jpg"
       ],
+      "imageAlts": [
+        "PLX InGround Pro 12W — IP68 SS316L in-ground LED pool light, round stainless steel LED array front view",
+        "PLX InGround Pro 12W — in-ground pool light bezel and LED lens close-up"
+      ],
       "applications": [
         "Infinity pools",
         "Resort swimming pools",
@@ -120,6 +124,10 @@
       "images": [
         "/images/products/plx-inground-slim-9w-01.jpg",
         "/images/products/plx-inground-slim-9w-02.jpg"
+      ],
+      "imageAlts": [
+        "PLX InGround Slim 9W — compact IP68 SS316L in-ground LED pool light, recessed stainless steel fixture",
+        "PLX InGround Slim 9W — recessed stainless steel pool light housing and lens"
       ],
       "applications": [
         "Medium swimming pools",

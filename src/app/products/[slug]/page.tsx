@@ -12,6 +12,7 @@ import { TechSpecsTable } from "@/components/products/TechSpecsTable";
 import { RGBWSimulator } from "@/components/products/RGBWSimulator";
 import { TransformerCalculator } from "@/components/products/TransformerCalculator";
 import { ProductCard } from "@/components/products/ProductCard";
+import { ProductImage } from "@/components/products/ProductImage";
 import {
   generateProductSchema,
   generateFAQSchema,
@@ -215,24 +216,31 @@ export default async function ProductPage({ params }: ProductPageProps) {
                 </div>
               </FadeContent>
 
-              {/* Right - Product Image Placeholder */}
+              {/* Right - Product image (graceful fallback to branded placeholder when the asset is absent) */}
               <FadeContent direction="right">
                 <div className="relative aspect-square overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#0A1628] to-[#0F1F3A]">
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <div className="text-center">
-                      <div className="mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-full bg-[#0EA5E9]/10">
-                        <Droplets className="h-10 w-10 text-[#0EA5E9]" />
-                      </div>
-                      <p className="text-sm text-white/30">
-                        {product.name}
-                        <br />
-                        <span className="text-xs">Product Image</span>
-                      </p>
-                    </div>
-                  </div>
+                  <ProductImage
+                    src={product.images[0]}
+                    alt={product.imageAlts?.[0] ?? `${product.name} — ${product.tagline}`}
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    priority
+                  />
                   {/* Glow effect */}
-                  <div className="absolute bottom-0 left-0 right-0 h-1/3 bg-gradient-to-t from-[#0EA5E9]/20 to-transparent" />
+                  <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-1/3 bg-gradient-to-t from-[#0EA5E9]/20 to-transparent" />
                 </div>
+                {product.images.length > 1 && (
+                  <div className="mt-4 grid grid-cols-2 gap-4">
+                    {product.images.slice(1).map((image, index) => (
+                      <div key={image} className="relative aspect-square overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#0A1628] to-[#0F1F3A]">
+                        <ProductImage
+                          src={image}
+                          alt={product.imageAlts?.[index + 1] ?? `${product.name} detail image ${index + 2}`}
+                          sizes="(max-width: 768px) 50vw, 25vw"
+                        />
+                      </div>
+                    ))}
+                  </div>
+                )}
               </FadeContent>
             </div>
           </div>
