@@ -21,6 +21,12 @@ export const metadata: Metadata = {
     "DMX512 pool light",
     "commercial infinity pool lighting",
     "wall mount pool light",
+    "inground pool lights",
+    "inground swimming pool lights",
+    "led pool lights for inground pool",
+    "inground pool light",
+    "NEC 680 pool light",
+    "12V pool light transformer",
   ],
 };
 
@@ -44,6 +50,21 @@ const faqs = [
     question: "Can in-ground pool lights be retrofitted into an existing pool?",
     answer:
       "Yes, our PLX InGround Slim 9W is specifically designed for retrofit applications with a compact 90mm diameter and 78mm cutout. For new construction, the PLX InGround Pro 12W offers a larger 120mm face with higher lumen output. We recommend consulting our engineering team for a custom retrofit plan.",
+  },
+  {
+    question: "How do you change or replace a light in an inground pool?",
+    answer:
+      "First switch off the breaker and the transformer or GFCI that feeds the light. For a wet-niche fixture, remove the face ring, then pull the fixture up out of the niche and onto the deck — the cord is long enough to reach the surface. Inspect and replace the gasket, and verify the replacement matches the existing voltage (12V or 120V) and wattage before re-sealing and re-seating the fixture.",
+  },
+  {
+    question: "What NEC code requirements apply to inground pool lights?",
+    answer:
+      "Under NEC Article 680, a wet-niche fixture in a forming shell is required for inground pools, the light face must sit roughly 4-18 in below the normal water level, equipotential bonding uses 8 AWG solid copper, and the junction box must be at least 8 in above the maximum water level and at least 4 ft from the pool edge. Fixtures and transformers must be listed (UL 676 and UL 379).",
+  },
+  {
+    question: "Are 316L or saltwater-grade materials necessary for an inground pool light?",
+    answer:
+      "For chlorine pools, 316L marine-grade stainless is recommended because its molybdenum content raises PREN and resists chloride pitting. For salt-chlorinator or coastal installations, use 316Ti or 904L and add a sacrificial zinc anode, because chloride concentrations around 3,000-5,000 ppm attack ordinary 304 stainless.",
   },
 ];
 
@@ -133,6 +154,76 @@ export default function InGroundPoolLightsPage() {
                   <div className="rounded-xl border border-white/10 bg-white/[0.02] p-6">
                     <h3 className="text-lg font-semibold text-white">{app.title}</h3>
                     <p className="mt-2 text-sm text-white/50">{app.desc}</p>
+                  </div>
+                </FadeContent>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Technical & Compliance Guide */}
+        <section className="border-t border-white/10 py-16">
+          <div className="mx-auto max-w-7xl px-4 md:px-8">
+            <FadeContent>
+              <h2 className="mb-3 text-2xl font-bold text-white">Inground Pool Light Engineering &amp; Compliance</h2>
+              <p className="mb-8 max-w-3xl text-white/50">
+                Beyond brightness, four factors decide whether an inground pool light system lasts a decade or fails within a season: marine-grade alloy, NEC 680 compliance, low-voltage (SELV) safety, and niche type.
+              </p>
+            </FadeContent>
+            <div className="grid gap-6 md:grid-cols-2">
+              {[
+                {
+                  title: "316L, 316Ti & 904L: Material vs Chloride Corrosion",
+                  points: [
+                    "316L stainless adds 2-3% molybdenum, raising its Pitting Resistance Equivalent Number (PREN) well above 304 and giving practical resistance to chloride pitting in pool water.",
+                    "316Ti adds titanium for weld stability in high-heat fabrication; 904L adds higher molybdenum and nickel for aggressive saltwater and coastal installations.",
+                    "Salt-chlorinator pools run roughly 3,000-5,000 ppm NaCl. Chloride ions attack the passive oxide film, causing pitting and crevice corrosion — the reason SS304 fixtures typically fail within months in chlorinated water.",
+                    "Electropolishing smooths the surface and removes iron contamination; a replaceable zinc sacrificial anode protects the stainless body and brass fittings in salt systems.",
+                    "Marine and saltwater fixtures are validated with ASTM B117 accelerated salt-spray testing — our marine line runs a 72-hour cycle.",
+                  ],
+                },
+                {
+                  title: "NEC 680: Forming Shells, Bonding & Junction Boxes",
+                  points: [
+                    "NEC 680.23 covers forming shells and wet-niche fixtures: the light face sits roughly 4-18 in below the normal water level, and the fixture must be removable and pullable to the deck for service.",
+                    "NEC 680.26 requires equipotential bonding with 8 AWG solid copper — a copper grid roughly 300 x 300 mm set about 150 mm from the pool shell, plus a 9 in² (approx. 5806 mm²) intentional water bond, connected by pressure connections to the pool shell and metal fittings.",
+                    "Non-metallic forming shells on LED fixtures may be exempt from bonding per NEC 680.26(B)(5) when the fixture is non-metallic and listed.",
+                    "NEC 680.24 requires the junction box to sit at least 8 in above the maximum water level and at least 4 ft from the pool edge, with the cord sealed by a listed cord seal.",
+                    "Underwriters Laboratories standards for this category include UL 676 (wet-location luminaires), UL 379 (swimming pool power units), and UL 1241 (swimming pool equipment).",
+                  ],
+                },
+                {
+                  title: "SELV Low-Voltage Safety & Transformer Sizing",
+                  points: [
+                    "Pool lighting uses SELV (Safety Extra Low Voltage): 12V AC or up to 30V DC, within NEC limits of 15V RMS / 21.2V peak / 30V DC for the low-voltage contact limit.",
+                    "The 120V to 12V transformer primary must be GFCI-protected; with a listed isolation transformer, a GFCI is generally not required on the 12V AC secondary (NEC 680.23(A)(8)).",
+                    "Voltage drop is the main cause of dim far-end fixtures: size wire by the round-trip distance and total load, and keep drop under 5-10%.",
+                    "Choose a UL Listed transformer sized at roughly 120% of the total fixture load — use the Transformer & Wire Gauge Calculator on any product page for your layout.",
+                    "For line-voltage (120V) fixtures, a GFCI must protect the circuit and the fixture must be listed for wet locations.",
+                  ],
+                },
+                {
+                  title: "Wet Niche vs Dry Niche & Fixture Sizing",
+                  points: [
+                    "Wet-niche fixtures mount in a forming shell in the pool wall and are removable underwater, so the light can be serviced without draining the pool.",
+                    "Dry-niche fixtures sit in a sealed dry enclosure behind the lens, keeping the lamp out of the water — useful for retrofits and shallow applications.",
+                    "As a sizing rule of thumb, one 12W fixture covers roughly 15-20 m² of pool surface for ambient lighting, or 8-10 m² for a high-illumination resort effect.",
+                    "Position the light face below the water line but high enough that swimmers do not kick it; in deep pools, consider a second row for even coverage.",
+                    "Match replacement wattage and voltage to the existing transformer and cord — 12V and 120V fixtures are not interchangeable.",
+                  ],
+                },
+              ].map((guide, i) => (
+                <FadeContent key={guide.title} delay={i * 0.1}>
+                  <div className="h-full rounded-xl border border-white/10 bg-white/[0.02] p-6">
+                    <h3 className="text-lg font-semibold text-white">{guide.title}</h3>
+                    <ul className="mt-3 space-y-2">
+                      {guide.points.map((point, j) => (
+                        <li key={j} className="flex items-start gap-2 text-sm text-white/50">
+                          <span className="mt-0.5 shrink-0 text-[#0EA5E9]">•</span>
+                          <span>{point}</span>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 </FadeContent>
               ))}
