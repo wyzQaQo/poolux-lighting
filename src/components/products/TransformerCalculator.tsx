@@ -341,15 +341,13 @@ export function TransformerCalculator() {
             <p className="text-xs text-white/40">
               Need a custom wiring layout for your specific pool dimensions?
             </p>
-            <Button
-              size="sm"
-              className="shrink-0 bg-gradient-to-r from-[#0EA5E9] to-[#38BDF8] text-white"
+            <Link
+              href="/contact"
+              className="inline-flex shrink-0 items-center justify-center rounded-lg bg-gradient-to-r from-[#0EA5E9] to-[#38BDF8] px-3.5 py-2 text-xs font-semibold text-white hover:opacity-90"
             >
-              <Link href="/contact">
-                Get Free Wiring Diagram
-                <ArrowRight className="ml-1.5 h-3.5 w-3.5" />
-              </Link>
-            </Button>
+              Get Free Wiring Diagram
+              <ArrowRight className="ms-1.5 h-3.5 w-3.5 rtl:rotate-180" />
+            </Link>
           </div>
         </div>
       </div>

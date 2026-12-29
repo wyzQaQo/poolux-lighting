@@ -49,7 +49,9 @@ function validatePayload(data: unknown): data is GeoFlowPayload {
 }
 
 function buildMdxFrontmatter(data: GeoFlowPayload): string {
-  const keywordsYaml = data.keywords.map((k) => `  - "${k.replace(/"/g, '\\"')}"`).join("\n");
+  const keywordsYaml = data.keywords
+    .map((k) => `  - "${k.replace(/"/g, '\\"')}"`)
+    .join("\n");
 
   return `---
 title: "${data.title.replace(/"/g, '\\"')}"
@@ -68,7 +70,6 @@ ${data.markdown}
 }
 
 export async function POST(req: NextRequest) {
-  // 1. Read body
   let body: string;
   try {
     body = await req.text();
@@ -79,17 +80,15 @@ export async function POST(req: NextRequest) {
     );
   }
 
-  // 2. Verify signature
   const sig = req.headers.get("x-hub-signature");
   if (!verifySignature(body, sig)) {
-    console.warn("[GEOFlow] 签名验证失败");
+    console.warn("[GEOFlow] Signature verification failed");
     return NextResponse.json(
-      { error: "unauthorized — signature mismatch" },
+      { error: "unauthorized - signature mismatch" },
       { status: 401 }
     );
   }
 
-  // 3. Parse & validate
   let data: unknown;
   try {
     data = JSON.parse(body);
@@ -103,13 +102,13 @@ export async function POST(req: NextRequest) {
   if (!validatePayload(data)) {
     return NextResponse.json(
       {
-        error: "invalid payload — missing required fields (title, slug, markdown, meta_description, keywords, author, published_at)",
+        error:
+          "invalid payload - missing required fields (title, slug, markdown, meta_description, keywords, author, published_at)",
       },
       { status: 422 }
     );
   }
 
-  // 4. Write MDX file
   try {
     const mdxDir = path.join(process.cwd(), "src", "data", "blog");
     await mkdir(mdxDir, { recursive: true });
@@ -118,9 +117,7 @@ export async function POST(req: NextRequest) {
     const filePath = path.join(mdxDir, `${data.slug}.mdx`);
     await writeFile(filePath, mdxContent, "utf-8");
 
-    console.log(
-      `[GEOFlow] ✅ 文章已写入: ${data.slug}.mdx (${data.title})`
-    );
+    console.log(`[GEOFlow] Article written: ${data.slug}.mdx (${data.title})`);
 
     return NextResponse.json({
       status: "ok",
@@ -128,7 +125,7 @@ export async function POST(req: NextRequest) {
       file: `src/data/blog/${data.slug}.mdx`,
     });
   } catch (err) {
-    console.error("[GEOFlow] 文件写入失败:", err);
+    console.error("[GEOFlow] Failed to write MDX file:", err);
     return NextResponse.json(
       { error: "failed to write MDX file", detail: String(err) },
       { status: 500 }
@@ -136,10 +133,13 @@ export async function POST(req: NextRequest) {
   }
 }
 
-// Reject non-POST methods
 export async function GET() {
   return NextResponse.json(
-    { status: "ok", message: "GEOFlow content receiver is running. Use POST to push articles." },
+    {
+      status: "ok",
+      message:
+        "GEOFlow content receiver is running. Use POST to push articles.",
+    },
     { status: 200 }
   );
 }

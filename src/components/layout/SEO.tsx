@@ -1,43 +1,64 @@
 import type { Metadata } from "next";
+import {
+  BASE_URL,
+  CONTACT_EMAIL,
+  WHATSAPP_TEL,
+  LOCALE_CONFIG,
+  buildAlternates,
+  getAbsoluteUrl,
+  type Locale,
+} from "@/lib/i18n";
 
-interface SEOProps {
+interface PageMetadataProps {
+  locale: Locale;
+  basePath: string;
   title: string;
   description: string;
   keywords?: string[];
   ogImage?: string;
-  canonical?: string;
   type?: "website" | "article";
+  publishedTime?: string;
+  authors?: string[];
 }
 
-export function generateSEOMetadata({
+/**
+ * 构建单页面完整多语言 Metadata（含自引用绝对 canonical 与全语种双向 hreflang + x-default）
+ */
+export function buildPageMetadata({
+  locale,
+  basePath,
   title,
   description,
   keywords = [],
   ogImage = "/images/og-default.jpg",
-  canonical,
   type = "website",
-}: SEOProps): Metadata {
-  const siteName = "Poolux Lighting";
-  const baseUrl = "https://100poollight.com";
+  publishedTime,
+  authors,
+}: PageMetadataProps): Metadata {
+  const alternates = buildAlternates(locale, basePath);
+  const ogUrl = getAbsoluteUrl(locale, basePath);
+  const ogLocale = LOCALE_CONFIG[locale].ogLocale;
 
   return {
-    title: `${title} | ${siteName}`,
+    title: { absolute: title },
     description,
-    keywords: keywords.join(", "),
-    metadataBase: new URL(baseUrl),
-    alternates: {
-      canonical: canonical || baseUrl,
-    },
+    keywords: keywords.length > 0 ? keywords : undefined,
+    metadataBase: new URL(BASE_URL),
+    alternates,
     openGraph: {
-      title: `${title} | ${siteName}`,
+      title,
       description,
-      siteName,
+      url: ogUrl,
+      siteName: "Poolux Lighting",
+      locale: ogLocale,
       type,
-      images: [{ url: ogImage, width: 1200, height: 630 }],
+      ...(publishedTime ? { publishedTime } : {}),
+      ...(authors ? { authors } : {}),
+      images: [{ url: ogImage, width: 1200, height: 630, alt: title }],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${title} | ${siteName}`,
+      title,
       description,
       images: [ogImage],
     },
@@ -55,29 +76,29 @@ export function generateSEOMetadata({
   };
 }
 
-// Structured Data generators
+// 结构化数据（JSON-LD）生成器
 
 export function generateOrganizationSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "Poolux Lighting",
-    url: "https://100poollight.com",
-    logo: "https://100poollight.com/images/logo.png",
+    url: BASE_URL,
+    logo: `${BASE_URL}/logo.svg`,
     description:
-      "Certified IP68 SS316L underwater lighting manufacturer for resort pools, marine infrastructures, and architectural water features.",
+      "IP68 SS316L commercial underwater LED systems engineered for saltwater resort pools, DMX512 musical fountains, and marine infrastructure.",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Zhongshan",
       addressRegion: "Guangdong",
-      postalCode: "528400",
       addressCountry: "CN",
     },
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: "+86-138-1234-5678",
+      telephone: WHATSAPP_TEL,
       contactType: "sales",
-      email: "sales@100poollight.com",
+      email: CONTACT_EMAIL,
+      availableLanguage: ["English", "Spanish", "French", "German", "Arabic"],
     },
   };
 }
@@ -86,13 +107,25 @@ export function generateProductSchema(product: {
   name: string;
   description: string;
   image?: string | string[];
+  url?: string;
+  material?: string;
 }) {
+  const images = Array.isArray(product.image)
+    ? product.image.map((img) =>
+        img.startsWith("http") ? img : `${BASE_URL}${img}`
+      )
+    : product.image
+    ? [product.image.startsWith("http") ? product.image : `${BASE_URL}${product.image}`]
+    : undefined;
+
   return {
     "@context": "https://schema.org",
     "@type": "Product",
     name: product.name,
     description: product.description,
-    image: product.image,
+    image: images,
+    url: product.url,
+    material: product.material,
     brand: {
       "@type": "Brand",
       name: "Poolux Lighting",
@@ -100,6 +133,7 @@ export function generateProductSchema(product: {
     manufacturer: {
       "@type": "Organization",
       name: "Poolux Lighting",
+      url: BASE_URL,
     },
   };
 }

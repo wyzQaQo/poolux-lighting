@@ -1,0 +1,368 @@
+{
+  "locale": "de",
+  "meta": {
+    "siteName": "Poolux Lighting",
+    "defaultTitle": "IP68 Edelstahl SS316L Poolleuchten & DMX512 Fontänenlicht",
+    "titleTemplate": "%s | Poolux",
+    "defaultDescription": "IP68 Unterwasserscheinwerfer aus SS316L für Salzwasserpools, DMX512-Musikfontänen und Marinas. 12V/24V DC SELV, 100 % druckgeprüft.",
+    "pages": {
+      "home": {
+        "title": "IP68 Edelstahl SS316L Poolleuchten & DMX512 Fontänenlicht",
+        "description": "IP68 Unterwasserscheinwerfer aus SS316L für Salzwasserpools, DMX512-Musikfontänen und Marinas. 12V/24V DC SELV, 100 % druckgeprüft."
+      },
+      "products": {
+        "title": "IP68 SS316L Unterwasserscheinwerfer & Fontänen-Katalog",
+        "description": "Entdecken Sie IP68-Unterwasserleuchten aus Edelstahl SS316L für Salzwasserpools, DMX512-Musikfontänen und Yachthäfen. 12V/24V DC."
+      },
+      "inGround": {
+        "title": "Einbau-Poolscheinwerfer IP68 SS316L | 12V/24V DC SELV",
+        "description": "Flächenbündige IP68-Einbauleuchten aus Edelstahl SS316L für Infinity-Pools und Hotelanlagen. 12V/24V DC SELV und DMX512 RGBW."
+      },
+      "fountain": {
+        "title": "DMX512 Musikfontänen-LED-Leuchten aus Edelstahl SS316L",
+        "description": "Ring- und Düsenleuchten aus SS316L mit IP68 und DMX512/RDM für Musikfontänen in Küstenresorts und synchronisierte Wasserspiele."
+      },
+      "marine": {
+        "title": "Salzwasser- & Marine-Unterwasserleuchten SS316L IP68",
+        "description": "Passivierte SS316L-Unterwasserscheinwerfer für Salzelektrolyse-Pools, Meerwasserbecken und Yachthäfen. Nach ASTM B117 geprüft."
+      },
+      "blog": {
+        "title": "Technik-Ratgeber für IP68 Unterwasser- & Poolbeleuchtung",
+        "description": "Fachbeiträge zu SS316L vs. SS304 Korrosion, 12V/24V DC SELV-Sicherheit, DMX512-Synchronisation und IP68-Druckprüfverfahren."
+      },
+      "about": {
+        "title": "Über Poolux | Hersteller für SS316L IP68 Unterwasser-LED",
+        "description": "Erfahren Sie, wie Poolux IP68-Unterwasserscheinwerfer aus Edelstahl SS316L für Salzwasserpools, Musikfontänen und Küstenprojekte baut."
+      },
+      "contact": {
+        "title": "Projektanfrage für Pool- & Fontänenbeleuchtung | Poolux",
+        "description": "Kontaktieren Sie Poolux unter sales@100poollight.com oder WhatsApp +1 (786) 408-2951 für DMX512-Schaltpläne und Angebote in 24 h."
+      },
+      "factory": {
+        "title": "SS316L-CNC-Fertigung & 100 % IP68-Prüfverfahren | Poolux",
+        "description": "Einblick in CNC-Edelstahlbearbeitung, SMT-Bestückung, Vakuum-Vollverguss, pneumatische Dichtheitsprüfung und 48h-Druckkammer."
+      },
+      "quality": {
+        "title": "100 % IP68-Dichtheitsprüfung & Salzsprühtest ASTM B117",
+        "description": "Jeder Poolux-Unterwasserscheinwerfer durchläuft Einzel-Dichtheitsprüfung, 48h-Unterwasser-Drucktest und ASTM-B117-Salzsprühtest."
+      },
+      "certificates": {
+        "title": "Normen IP68, CE, RoHS, FCC & ASTM B117 | Poolux Lighting",
+        "description": "Normenübersicht für SS316L-Unterwasserleuchten: IEC 60529 IP68, CE, RoHS, FCC, ASTM B117 Salzsprühtest und 12V/24V DC SELV."
+      },
+      "resources": {
+        "title": "Schaltpläne, DMX512-Leitfäden & Montagehilfen | Poolux",
+        "description": "Fordern Sie Datenblätter, Montageanleitungen, DMX512-Kanalpläne und Spannungsfall-Tabellen für gewerbliche Poolbeleuchtung an."
+      },
+      "privacy": {
+        "title": "Datenschutzerklärung für Projektanfragen | Poolux Lighting",
+        "description": "Informationen zur Verarbeitung und zum Schutz von Projekt- und Kontaktdaten bei Anfragen über 100poollight.com."
+      },
+      "terms": {
+        "title": "Allgemeine Geschäftsbedingungen für B2B-Kunden | Poolux",
+        "description": "Angebotsgültigkeit, Lieferzeiten, Gewährleistung und B2B-Lieferbedingungen für IP68-Unterwasserleuchten von Poolux Lighting."
+      }
+    }
+  },
+  "nav": {
+    "home": "Startseite",
+    "products": "Produkte",
+    "blog": "Fachblog",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "viewAllProducts": "Alle Produkte anzeigen",
+    "quoteCta": "Angebot anfordern",
+    "languageLabel": "Sprache",
+    "categories": {
+      "in-ground-pool-lights": {
+        "title": "Einbau-Poolscheinwerfer",
+        "description": "Flächenbündige SS316L-LEDs für Infinity- und Hotelpools"
+      },
+      "fountain-water-feature-lights": {
+        "title": "Fontänen- & Wasserspiel-LEDs",
+        "description": "DMX512/RDM-Ringscheinwerfer für Musikfontänen"
+      },
+      "marine-saltwater-lights": {
+        "title": "Salzwasser- & Marineleuchten",
+        "description": "Passivierter Edelstahl SS316L für Salzwasser & Marinas"
+      }
+    }
+  },
+  "hero": {
+    "badge": "IP68 · SS316L (EN 1.4404) · 12V/24V DC SELV · DMX512 / RDM",
+    "titleLine1": "IP68 SS316L Unterwasserscheinwerfer",
+    "titleLine2": "Salzwasserpools & DMX512-Musikfontänen",
+    "description": "Konzipiert für Salzwasser-Resortpools, musiksynchrone DMX512-Springbrunnen und Yachthäfen. Jede einzelne Leuchte durchläuft vor dem Versand eine 100-%-Dichtheitsprüfung und einen 48-Stunden-Druckkammertest.",
+    "primaryCta": "IP68-SS316L-Katalog entdecken",
+    "secondaryCta": "Angebot & Schaltplan anfordern",
+    "trust": [
+      {
+        "label": "100 % Einzelprüfung",
+        "desc": "Pneumatiktest + 48 h Unterwasserdruck"
+      },
+      {
+        "label": "12V/24V DC SELV",
+        "desc": "Sichere Kleinspannung nach IEC 60364-7-702"
+      },
+      {
+        "label": "Passivierter SS316L",
+        "desc": "Molybdänlegierung für Chlor- & Salzwasser"
+      }
+    ]
+  },
+  "certifications": {
+    "eyebrow": "100 % Einzel-Dichtheitsprüfung vor Auslieferung",
+    "items": [
+      { "name": "IP68", "desc": "IEC 60529 staubdicht und dauerhaft tauchfähig" },
+      { "name": "CE", "desc": "Europäische Sicherheits- und EMV-Konformität" },
+      { "name": "RoHS", "desc": "Schadstofffreie Elektronikfertigung" },
+      { "name": "FCC", "desc": "Elektromagnetische Verträglichkeit" },
+      { "name": "ASTM B117", "desc": "72-Stunden-Salzsprühnebel-Korrosionsprüfung" },
+      { "name": "SELV DC", "desc": "Schutzkleinspannung 12V/24V DC" }
+    ]
+  },
+  "categoriesSection": {
+    "label": "Produktkategorien",
+    "title": "Entwickelt für anspruchsvolle Wasseranlagen",
+    "description": "Drei spezialisierte Unterwasser-LED-Serien für gewerbliche Schwimmbecken, DMX512-Musikfontänen und hochsalzhaltige Küstenprojekte.",
+    "browsePrefix": "Entdecken:",
+    "viewAllCta": "Alle IP68 SS316L Pool- & Fontänenleuchten ansehen"
+  },
+  "blueOcean": {
+    "badge": "Spezialserie für Küsten- & Fontänenprojekte",
+    "title": "SS316L IP68 DMX512 Musikfontänen- & Salzwasserpool-Leuchten",
+    "description": "Salzelektrolyse-Becken und Musikfontänen an Küstenstandorten sind hoher Chloridbelastung, Streuströmen und strengen DMX512-Taktanforderungen ausgesetzt. Setzen Sie auf passivierten Edelstahl SS316L (EN 1.4404) mit Vollverguss.",
+    "selectionTitle": "Schnelle technische Auswahltabelle",
+    "tableHeaders": ["Einsatzbereich", "Salzgehalt / Wasserart", "Empfohlene Steuerung", "Empfohlenes Modell"],
+    "tableRows": [
+      ["Musikfontänen in Küstenresorts (8–12 m Fontänenhöhe)", "Meeresgischt / bis 35.000 ppm", "DMX512-A / RDM (24V DC)", "PLX AquaSync 36W"],
+      ["Salzelektrolyse- & Meerwasser-Infinity-Pools", "3.500–35.000 ppm NaCl", "DMX512 / RDM (12V/24V DC)", "PLX SaltShield 24W"],
+      ["Musiksynchrone Hochstrahl-Fontänenanlagen", "Chlor- oder Küstenwasser", "44Hz flimmerfreies DMX512", "PLX Chorus 27W"]
+    ],
+    "cta": "Technische Unterlagen für Salzwasser & DMX512 anfordern"
+  },
+  "valueProp": {
+    "label": "Warum Poolux",
+    "title": "Konstruiert gegen Ausfälle unter Wasser",
+    "description": "Der Austausch einer defekten Unterwasserleuchte erfordert die Beckenentleerung und Betriebsunterbrechung. Unsere Konstruktion kombiniert Korrosionsschutz, Vakuum-Vollverguss und lückenlose Stückprüfung.",
+    "metrics": [
+      { "value": "100 %", "label": "Stückweise Dichtheitsprüfung" },
+      { "value": "48 Std.", "label": "Unterwasser-Drucktest" },
+      { "value": "SS316L", "label": "Edelstahl EN 1.4404" },
+      { "value": "24 Std.", "label": "Technische Angebotsantwort" }
+    ],
+    "pillars": [
+      {
+        "title": "100 % Dichtheitsprüfung vor Versand",
+        "description": "Jede Leuchte durchläuft eine pneumatische Mikroleck-Prüfung sowie 48 Stunden in der Druckkammer bei doppelter Nenntauchtiefe."
+      },
+      {
+        "title": "Durchgängig Edelstahl SS316L (EN 1.4404)",
+        "description": "Gehäuse, Blende, Schrauben, Düsenklemmung, Schwenkbügel und Kabelverschraubung bestehen einheitlich aus SS316L ohne Kontaktkorrosion."
+      },
+      {
+        "title": "DMX512-A & RDM Show-Integration",
+        "description": "Normgerechte ANSI-E1.11-Adressierung und hochfrequente PWM-Dimmung ermöglichen direkte Einbindung in Hotel- und Fontänensteuerungen."
+      },
+      {
+        "title": "Schaltplan- & Trafo-Auslegung",
+        "description": "Unser Ingenieurteam liefert zu jeder Projektanfrage Leuchtenabstände, Kupferquerschnitte und Transformator-Dimensionierung."
+      }
+    ]
+  },
+  "ctaSection": {
+    "titleLead": "Bereit zur Planung",
+    "titleAccent": "Ihrer Wasserbeleuchtung?",
+    "description": "Nennen Sie uns Beckenmaße, Düsenanzahl oder Wasserqualität. Sie erhalten innerhalb von 24 Stunden Leuchtenliste, Schaltplan und Angebot.",
+    "cards": [
+      {
+        "title": "Trafo- & Kabelrechner",
+        "desc": "Berechnen Sie Transformatorleistung in VA und optimalen Kupferquerschnitt gegen Spannungsfall.",
+        "btn": "Zum Produktkatalog & Rechner"
+      },
+      {
+        "title": "Ingenieur-Fachblog",
+        "desc": "Vertiefen Sie Ihr Wissen zu SS316L-Korrosionsschutz, SELV-Sicherheit, DMX512 und IP68-Tests.",
+        "btn": "Fachbeiträge lesen"
+      },
+      {
+        "title": "Projektangebot anfordern",
+        "desc": "Erhalten Sie innerhalb von 24 Stunden Lichtlayout, DMX-Verdrahtungsplan und Großhandelspreise.",
+        "btn": "IP68-Angebot anfordern"
+      }
+    ]
+  },
+  "blogSection": {
+    "label": "Fachwissen",
+    "title": "Technische Leitfäden für Fachplaner",
+    "description": "Praxisnahe Dokumentation zu Werkstoffkunde, 12V/24V DC Elektrosicherheit, DMX512-Ansteuerung und IP68-Prüfverfahren.",
+    "readMore": "Min. Lesezeit",
+    "viewAll": "Alle Fachbeiträge ansehen",
+    "backToBlog": "Zurück zum Fachblog",
+    "keyTakeaways": "Wichtigste technische Erkenntnisse",
+    "relatedArticles": "Ähnliche Fachbeiträge",
+    "ctaTitle": "Benötigen Sie Planungsunterstützung für Ihr Becken oder Ihre Fontäne?",
+    "ctaDesc": "Senden Sie uns Ihre Beckenmaße und Wasserdaten für Schaltplan, Trafoauslegung und Angebot innerhalb von 24 Stunden.",
+    "ctaButton": "Technisches Angebot anfordern"
+  },
+  "productsUi": {
+    "catalogBadge": "Produktkatalog",
+    "catalogTitle": "Gewerbliche IP68 SS316L Unterwasser-LED-Leuchten",
+    "catalogAccent": "Pools, Fontänen & Salzwasseranlagen",
+    "catalogDesc": "Jede Leuchte wird zu 100 % luftdichtheitsgeprüft und 48 Stunden im Druckbecken getestet. Filtern Sie nach Einsatzbereich oder Salzwasser-DMX512-Serie.",
+    "allTab": "Alle Produkte",
+    "blueOceanTab": "Salzwasser- & DMX512-Serie",
+    "detailsLabel": "Details",
+    "warrantyLabel": "Garantie",
+    "backToProducts": "Zurück zu den Produkten",
+    "inputVoltage": "Eingangsspannung",
+    "waterproofRating": "Schutzart",
+    "material": "Werkstoff",
+    "requestQuoteCta": "Angebot & Schaltplan anfordern",
+    "whatsappCta": "WhatsApp Technik",
+    "tabs": {
+      "specs": "Technische Daten",
+      "simulator": "RGBW-Simulator",
+      "calculator": "Trafo-Rechner",
+      "faq": "Technische FAQ"
+    },
+    "keyFeatures": "Technische Konstruktionsmerkmale",
+    "applications": "Typische Einsatzbereiche",
+    "relatedProducts": "Passende Leuchten",
+    "readyToSpecify": "Möchten Sie planen mit",
+    "readyDesc": "Fordern Sie ein Projektangebot, Abstandsberatung und einen Kleinspannungs-Schaltplan innerhalb von 24 Stunden an.",
+    "specGroups": {
+      "electrical": "Elektrik & Lichttechnik",
+      "physical": "Werkstoffe & Schutzart",
+      "dimensions": "Abmessungen & Anschluss"
+    },
+    "specLabels": {
+      "voltage": "Betriebsspannung",
+      "wattage": "Leistungsaufnahme",
+      "lumenOutput": "Lichtstrom",
+      "beamAngle": "Abstrahlwinkel",
+      "controlProtocol": "Steuerungsprotokoll",
+      "colorTemp": "Lichtfarbe / CCT",
+      "material": "Gehäusewerkstoff",
+      "ipRating": "Schutzart",
+      "salinityRating": "Salzwasser-Eignung",
+      "certifications": "Normen & Prüfungen",
+      "warranty": "Gewährleistung",
+      "lifespan": "LED-Nennlebensdauer",
+      "diameter": "Außendurchmesser",
+      "height": "Bauhöhe",
+      "cutout": "Einbauöffnung",
+      "centerHole": "Zentrale Düsenbohrung",
+      "cableLength": "Standard-Kabellänge"
+    }
+  },
+  "form": {
+    "title": "Projektanfrage senden",
+    "name": "Vollständiger Name *",
+    "namePlaceholder": "Thomas Weber",
+    "company": "Unternehmen / Planungsbüro *",
+    "companyPlaceholder": "Alpen & Küste Wassertechnik GmbH",
+    "email": "Geschäftliche E-Mail *",
+    "emailPlaceholder": "name@unternehmen.de",
+    "emailHint": "Bitte geben Sie eine gültige geschäftliche E-Mail-Adresse ein.",
+    "phone": "Telefon / WhatsApp",
+    "phonePlaceholder": "+1 (786) 408-2951",
+    "product": "Gewünschtes Modell / Serie",
+    "productPlaceholder": "z. B. PLX AquaSync 36W DMX512 — 40 Stück",
+    "message": "Projektdetails *",
+    "messagePlaceholder": "Beschreiben Sie Beckenmaße, Wasserart (Süß-/Salz-/Meerwasser), gewünschte Spannung (12V/24V DC) und Zeitplan...",
+    "requiredHint": "Dieses Feld ist erforderlich.",
+    "submit": "Anfrage senden — Rückmeldung in 24 Std.",
+    "submitting": "Wird gesendet...",
+    "successTitle": "Anfrage erfasst",
+    "successDesc": "Vielen Dank. Für dringende Rückfragen erreichen Sie unsere Ingenieure direkt unter sales@100poollight.com oder WhatsApp +1 (786) 408-2951."
+  },
+  "quickInquiry": {
+    "triggerLabel": "Schnellanfrage",
+    "title": "Poolux Technik-Team",
+    "subtitle": "Direktkontakt für SS316L-Salzwasserpools & DMX512-Fontänen",
+    "emailLabel": "E-Mail Vertrieb & Technik",
+    "whatsappLabel": "WhatsApp Direktkontakt",
+    "formCta": "Vollständiges Anfrageformular öffnen",
+    "closeLabel": "Schließen"
+  },
+  "footer": {
+    "brandDesc": "Gewerbliche IP68-Unterwasser-LED-Systeme aus Edelstahl SS316L für Salzwasser-Resortpools, DMX512-Musikfontänen und Marineanlagen.",
+    "productsTitle": "Produkte",
+    "resourcesTitle": "Ressourcen",
+    "companyTitle": "Unternehmen",
+    "links": {
+      "inGround": "Einbau-Poolscheinwerfer",
+      "fountain": "Fontänen- & Wasserspiel-LEDs",
+      "marine": "Marine- & Salzwasserleuchten",
+      "allProducts": "Alle Produkte",
+      "blog": "Technik-Blog",
+      "wiring": "Schaltpläne",
+      "guides": "Montageanleitungen",
+      "certs": "Normen & Prüfungen",
+      "about": "Über Poolux",
+      "factory": "Fertigungsprozess",
+      "quality": "Qualitätssicherung",
+      "contact": "Kontakt"
+    },
+    "newsletterTitle": "Technische Hinweise & DMX512-Updates",
+    "newsletterDesc": "Erhalten Sie Prüfberichte zu IP68, Salzwasserkorrosion und neuen Leuchtenserien.",
+    "newsletterPlaceholder": "sales@100poollight.com",
+    "newsletterDone": "Angemeldet",
+    "rights": "Poolux Lighting. Alle Rechte vorbehalten.",
+    "privacy": "Datenschutz",
+    "terms": "AGB"
+  },
+  "pages": {
+    "about": {
+      "badge": "Über Poolux",
+      "title": "Entwicklung & Lieferung von",
+      "accent": "SS316L IP68 Unterwasser-LED-Systemen",
+      "milestonesTitle": "Konstruktionsschwerpunkte",
+      "qualityTitle": "100-%-Stückprüfung statt Stichprobe",
+      "qualityDesc": "Jeder Poolux-Scheinwerfer durchläuft einzeln eine pneumatische Dichtheitsprüfung und einen 48-Stunden-Drucktest im Wasserbecken. Fehlerhafte Exemplare werden konsequent aussortiert."
+    },
+    "contact": {
+      "badge": "Kontakt",
+      "title": "Angebot & Schaltplan für Ihr",
+      "accent": "Pool- oder Fontänenprojekt",
+      "desc": "Übermitteln Sie uns Beckenmaße, Wasserchemie und DMX512-Anforderungen. Sie erhalten innerhalb von 24 Stunden Leuchtenplan, Trafoauslegung und Angebot.",
+      "infoTitle": "Direkte Kontaktwege",
+      "emailLabel": "E-Mail",
+      "whatsappLabel": "WhatsApp / Direkt",
+      "whatsappAction": "Per WhatsApp schreiben",
+      "locationLabel": "Fertigungsstandort",
+      "hoursLabel": "Erreichbarkeit Technik",
+      "hoursValue": "Mo–Sa: 08:00 – 18:00 (UTC+8)",
+      "urgentTitle": "Eilige Ausschreibung?",
+      "urgentDesc": "Schreiben Sie unserem Team über WhatsApp (+1 (786) 408-2951) oder per E-Mail an sales@100poollight.com für rasche technische Klärung."
+    },
+    "factory": {
+      "badge": "Fertigungsablauf",
+      "title": "Präzise SS316L-Fertigung & IP68-Validierung",
+      "desc": "Integrierte CNC-Bearbeitung aus Edelstahl SS316L, automatisierte SMT-Bestückung, Vakuum-Vollverguss und 100-%-Druckkammerprüfung.",
+      "ctaTitle": "Benötigen Sie Muster oder Ausschreibungsunterlagen?",
+      "ctaDesc": "Fordern Sie Prüfmuster, Werkstoffnachweise für SS316L und IP68-Prüfprotokolle für Ihre Projektunterlagen an.",
+      "ctaBtn": "Muster & Unterlagen anfordern"
+    },
+    "quality": {
+      "badge": "Qualitätssicherung",
+      "title": "100 % Einzelprüfung auf Dichtheit & Korrosion",
+      "desc": "Wir prüfen eingehenden SS316L-Edelstahl, testen jede fertige Leuchte pneumatisch auf Mikrolecks und validieren 48 Stunden unter Überdruck."
+    },
+    "certificates": {
+      "badge": "Normen & Prüfungen",
+      "title": "Internationale Normen & Prüfprotokolle",
+      "desc": "Poolux-Leuchten werden nach IEC 60529 IP68, CE, RoHS, FCC, ASTM B117 Salzsprühtest und IEC 60364-7-702 SELV-Kleinspannung ausgelegt.",
+      "footerNote": "Prüfberichte und Konformitätsnachweise stellen wir für qualifizierte Projektanfragen bereit."
+    },
+    "resources": {
+      "badge": "Technik-Bibliothek",
+      "title": "Schaltpläne, DMX512-Tabellen &",
+      "accent": "Montageanleitungen",
+      "desc": "Planungsunterlagen für TGA-Ingenieure, Fontänenbauer und Landschaftsarchitekten im gewerblichen Unterwasser-LED-Bereich.",
+      "requestBtn": "Dokument anfordern",
+      "footerNote": "Benötigen Sie einen individuellen Schaltplan für Ihren Pool oder Ihre Musikfontäne?"
+    }
+  }
+}

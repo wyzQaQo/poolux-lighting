@@ -4,6 +4,13 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* ========================================
+   Modern Web Guidance (1): Cross-document View Transitions
+   ======================================== */
+@view-transition {
+  navigation: auto;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -52,48 +59,30 @@
    POOLUX LIGHTING — Ocean Dark Theme
    ======================================== */
 :root {
-  /* Deep Ocean Base */
   --background: oklch(0.12 0.02 250);
   --foreground: oklch(0.95 0.01 250);
   --card: oklch(0.15 0.02 245);
   --card-foreground: oklch(0.95 0.01 250);
   --popover: oklch(0.16 0.02 245);
   --popover-foreground: oklch(0.95 0.01 250);
-
-  /* Tech Blue Primary — LED light glow */
   --primary: oklch(0.65 0.18 235);
   --primary-foreground: oklch(0.98 0.01 250);
-
-  /* Surface */
   --secondary: oklch(0.18 0.02 245);
   --secondary-foreground: oklch(0.9 0.01 250);
-
-  /* Muted */
   --muted: oklch(0.2 0.02 245);
   --muted-foreground: oklch(0.6 0.03 240);
-
-  /* Accent — Safety/Warning Orange */
   --accent: oklch(0.65 0.18 45);
   --accent-foreground: oklch(0.98 0 0);
-
-  /* Destructive */
   --destructive: oklch(0.55 0.2 20);
-
-  /* Borders */
   --border: oklch(0.25 0.03 245);
   --input: oklch(0.22 0.03 245);
   --ring: oklch(0.65 0.18 235);
-
-  /* Charts */
   --chart-1: oklch(0.65 0.18 235);
   --chart-2: oklch(0.55 0.15 190);
   --chart-3: oklch(0.6 0.2 260);
   --chart-4: oklch(0.65 0.18 45);
   --chart-5: oklch(0.5 0.1 160);
-
   --radius: 0.75rem;
-
-  /* Sidebar */
   --sidebar: oklch(0.14 0.02 245);
   --sidebar-foreground: oklch(0.9 0.01 250);
   --sidebar-primary: oklch(0.65 0.18 235);
@@ -142,12 +131,53 @@
   * {
     @apply border-border outline-ring/50;
   }
+
+  html {
+    @apply font-sans scroll-smooth;
+    /* Modern Web Guidance (4): Smooth keyword-height interpolation for <details> */
+    interpolate-size: allow-keywords;
+  }
+
   body {
     @apply bg-background text-foreground antialiased;
     font-feature-settings: "rlig" 1, "calt" 1;
   }
-  html {
-    @apply font-sans scroll-smooth;
+
+  /* Modern Web Guidance (2): Balanced headings & pretty paragraphs */
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Modern Web Guidance (5): Auto-sizing textareas & delayed :user-invalid validation */
+  textarea {
+    field-sizing: content;
+    min-block-size: 6.5rem;
+    max-block-size: 18rem;
+  }
+
+  input:user-invalid,
+  textarea:user-invalid,
+  select:user-invalid {
+    border-color: oklch(0.62 0.22 25);
+    box-shadow: 0 0 0 2px oklch(0.62 0.22 25 / 0.2);
+  }
+
+  .mwg-field:has(:user-invalid) label {
+    color: oklch(0.75 0.18 25);
+  }
+
+  .mwg-field .mwg-error-hint {
+    display: none;
+  }
+
+  .mwg-field:has(:user-invalid) .mwg-error-hint {
+    display: block;
   }
 
   /* Selection glow */
@@ -158,16 +188,120 @@
 }
 
 /* ========================================
+   Modern Web Guidance (3): Below-the-fold rendering optimization
+   ======================================== */
+.section-defer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}
+
+/* ========================================
+   Modern Web Guidance (4): Smooth native <details> expansion
+   ======================================== */
+.mwg-details::details-content {
+  block-size: 0;
+  overflow: clip;
+  opacity: 0;
+  transition:
+    block-size 0.3s ease,
+    opacity 0.25s ease,
+    content-visibility 0.3s allow-discrete;
+}
+
+.mwg-details[open]::details-content {
+  block-size: auto;
+  opacity: 1;
+}
+
+/* ========================================
+   Modern Web Guidance (6): Container queries for product cards
+   ======================================== */
+.card-container {
+  container-type: inline-size;
+}
+
+@container (min-width: 340px) {
+  .card-spec-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/* ========================================
+   Modern Web Guidance (7a): Pure CSS Scroll Progress Indicator
+   ======================================== */
+.scroll-progress-bar {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  z-index: 60;
+  inline-size: 100%;
+  block-size: 3px;
+  transform-origin: inline-start;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, #0ea5e9, #38bdf8, #06b6d4);
+  pointer-events: none;
+}
+
+@supports (animation-timeline: scroll()) {
+  @keyframes mwg-scroll-progress {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+
+  .scroll-progress-bar {
+    animation: mwg-scroll-progress linear both;
+    animation-timeline: scroll(root block);
+  }
+}
+
+/* ========================================
+   Modern Web Guidance (7b): Native popover="auto" Quick Inquiry Card
+   ======================================== */
+.quick-inquiry-popover {
+  position: fixed;
+  inset: auto;
+  inset-block-end: 5rem;
+  inset-inline-end: 1.25rem;
+  margin: 0;
+  max-inline-size: min(22rem, calc(100vw - 2rem));
+  opacity: 0;
+  transform: translateY(10px) scale(0.97);
+  transition:
+    opacity 0.22s ease,
+    transform 0.22s ease,
+    display 0.22s allow-discrete,
+    overlay 0.22s allow-discrete;
+}
+
+.quick-inquiry-popover:popover-open {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@starting-style {
+  .quick-inquiry-popover:popover-open {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+  }
+}
+
+/* ========================================
    Custom Utilities
    ======================================== */
 @utility text-glow {
   text-shadow: 0 0 20px oklch(0.65 0.18 235 / 0.5),
-               0 0 40px oklch(0.65 0.18 235 / 0.2);
+    0 0 40px oklch(0.65 0.18 235 / 0.2);
 }
 
 @utility text-glow-accent {
   text-shadow: 0 0 20px oklch(0.65 0.18 45 / 0.5),
-               0 0 40px oklch(0.65 0.18 45 / 0.2);
+    0 0 40px oklch(0.65 0.18 45 / 0.2);
 }
 
 @utility glass-panel {
@@ -184,44 +318,113 @@
 
 @utility glow-border {
   box-shadow: 0 0 15px oklch(0.65 0.18 235 / 0.15),
-              inset 0 0 15px oklch(0.65 0.18 235 / 0.05);
+    inset 0 0 15px oklch(0.65 0.18 235 / 0.05);
 }
 
 /* ========================================
    Animations
    ======================================== */
 @keyframes pulse-glow {
-  0%, 100% { opacity: 0.4; }
-  50% { opacity: 0.8; }
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.8;
+  }
 }
 
 @keyframes float {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-10px); }
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
 }
 
 @keyframes shimmer {
-  0% { background-position: -200% 0; }
-  100% { background-position: 200% 0; }
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
 }
 
 @keyframes water-ripple {
-  0% { transform: scale(0.95); opacity: 0.6; }
-  50% { transform: scale(1.05); opacity: 0.3; }
-  100% { transform: scale(0.95); opacity: 0.6; }
+  0% {
+    transform: scale(0.95);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.3;
+  }
+  100% {
+    transform: scale(0.95);
+    opacity: 0.6;
+  }
 }
 
 @keyframes light-ray {
-  0% { opacity: 0.1; transform: rotate(0deg) scale(1); }
-  50% { opacity: 0.3; transform: rotate(180deg) scale(1.2); }
-  100% { opacity: 0.1; transform: rotate(360deg) scale(1); }
+  0% {
+    opacity: 0.1;
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    opacity: 0.3;
+    transform: rotate(180deg) scale(1.2);
+  }
+  100% {
+    opacity: 0.1;
+    transform: rotate(360deg) scale(1);
+  }
 }
 
-.animate-pulse-glow { animation: pulse-glow 3s ease-in-out infinite; }
-.animate-float { animation: float 6s ease-in-out infinite; }
-.animate-shimmer { animation: shimmer 2s linear infinite; }
-.animate-water-ripple { animation: water-ripple 4s ease-in-out infinite; }
-.animate-light-ray { animation: light-ray 8s linear infinite; }
+.animate-pulse-glow {
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+.animate-shimmer {
+  animation: shimmer 2s linear infinite;
+}
+.animate-water-ripple {
+  animation: water-ripple 4s ease-in-out infinite;
+}
+.animate-light-ray {
+  animation: light-ray 8s linear infinite;
+}
+
+/* ========================================
+   Reduced-motion protection (Modern Web Guidance)
+   ======================================== */
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  .scroll-progress-bar,
+  .animate-pulse-glow,
+  .animate-float,
+  .animate-shimmer,
+  .animate-water-ripple,
+  .animate-light-ray {
+    animation: none !important;
+  }
+
+  .mwg-details::details-content,
+  .quick-inquiry-popover {
+    transition: none !important;
+  }
+}
 
 /* ========================================
    Scrollbar

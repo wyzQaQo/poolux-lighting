@@ -1,0 +1,368 @@
+{
+  "locale": "es",
+  "meta": {
+    "siteName": "Poolux Lighting",
+    "defaultTitle": "Luces LED Subacuáticas IP68 SS316L y Fuentes DMX512",
+    "titleTemplate": "%s | Poolux",
+    "defaultDescription": "Iluminación LED subacuática IP68 en acero SS316L para piscinas de agua salada, fuentes musicales DMX512 y marinas. 12V/24V DC SELV, prueba 100 %.",
+    "pages": {
+      "home": {
+        "title": "Luces LED Subacuáticas IP68 SS316L y Fuentes DMX512",
+        "description": "Iluminación LED subacuática IP68 en acero SS316L para piscinas de agua salada, fuentes musicales DMX512 y marinas. 12V/24V DC SELV, prueba 100 %."
+      },
+      "products": {
+        "title": "Catálogo de Luces LED IP68 SS316L para Piscina y Fuente",
+        "description": "Explore luminarias LED IP68 en SS316L para piscinas de agua salada, fuentes musicales DMX512 y muelles marinos. 12V/24V DC suministro directo."
+      },
+      "inGround": {
+        "title": "Focos Empotrables IP68 SS316L para Piscina | 12V/24V",
+        "description": "Focos LED empotrables IP68 en acero inoxidable SS316L para piscinas desbordantes y hoteles. Seguridad 12V/24V DC SELV y control DMX512 RGBW."
+      },
+      "fountain": {
+        "title": "Luces LED DMX512 para Fuentes Musicales | SS316L IP68",
+        "description": "Luminarias de aro y boquilla central en SS316L IP68 con DMX512/RDM para fuentes musicales en resorts costeros y espectáculos de agua."
+      },
+      "marine": {
+        "title": "Luces LED SS316L para Piscinas de Agua Salada y Marinas",
+        "description": "Luminarias LED subacuáticas IP68 en SS316L pasivado para piscinas de cloración salina, agua de mar y puertos deportivos. Ensayo ASTM B117."
+      },
+      "blog": {
+        "title": "Guías Técnicas de Iluminación Subacuática IP68 y DMX512",
+        "description": "Artículos técnicos sobre corrosión SS316L vs SS304, seguridad eléctrica 12V/24V DC SELV, sincronización DMX512 y pruebas de estanqueidad IP68."
+      },
+      "about": {
+        "title": "Acerca de Poolux | Fabricante LED Subacuático SS316L",
+        "description": "Conozca cómo Poolux diseña sistemas LED subacuáticos IP68 en acero SS316L para resorts de agua salada, fuentes musicales y proyectos marinos."
+      },
+      "contact": {
+        "title": "Solicite Cotización de Luces para Piscina y Fuente",
+        "description": "Contacte a Poolux en sales@100poollight.com o WhatsApp +1 (786) 408-2951 para esquemas de cableado DMX512 y cotización técnica en 24 horas."
+      },
+      "factory": {
+        "title": "Fabricación SS316L y Pruebas IP68 | Poolux Lighting",
+        "description": "Conozca nuestro proceso de mecanizado CNC en SS316L, ensamblaje SMT, encapsulado en resina al vacío y prueba individual de presión de 48 horas."
+      },
+      "quality": {
+        "title": "Control de Calidad IP68 y Ensayo Salino ASTM B117",
+        "description": "Cada luminaria LED subacuática Poolux supera pruebas neumáticas de estanqueidad, inmersión bajo presión de 48 h y validación salina ASTM B117."
+      },
+      "certificates": {
+        "title": "Normas IP68, CE, RoHS, FCC y ASTM B117 | Poolux",
+        "description": "Cumplimiento técnico de luminarias subacuáticas SS316L: IEC 60529 IP68, CE, RoHS, FCC, ASTM B117 y muy baja tensión de seguridad SELV."
+      },
+      "resources": {
+        "title": "Esquemas de Cableado y Recursos Técnicos IP68 | Poolux",
+        "description": "Solicite fichas técnicas, manuales de instalación, mapas de canales DMX512 y guías de caída de tensión para proyectos de iluminación acuática."
+      },
+      "privacy": {
+        "title": "Política de Privacidad | Poolux Lighting",
+        "description": "Cómo Poolux Lighting recopila, utiliza y protege los datos de consulta comercial y técnica enviados a través de 100poollight.com."
+      },
+      "terms": {
+        "title": "Términos de Servicio | Poolux Lighting",
+        "description": "Validez de cotizaciones comerciales, plazos de fabricación, cobertura de garantía y condiciones de suministro de luminarias IP68 Poolux."
+      }
+    }
+  },
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "blog": "Blog",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "viewAllProducts": "Ver todos los productos",
+    "quoteCta": "Cotizar",
+    "languageLabel": "Idioma",
+    "categories": {
+      "in-ground-pool-lights": {
+        "title": "Focos Empotrables de Piscina",
+        "description": "LED rasantes SS316L para piscinas desbordantes y resorts"
+      },
+      "fountain-water-feature-lights": {
+        "title": "Luces para Fuentes y Cascadas",
+        "description": "Aros centrales DMX512/RDM para fuentes musicales"
+      },
+      "marine-saltwater-lights": {
+        "title": "Luces Marinas y Agua Salada",
+        "description": "Acero SS316L pasivado para agua salada y muelles"
+      }
+    }
+  },
+  "hero": {
+    "badge": "IP68 · SS316L (EN 1.4404) · 12V/24V DC SELV · DMX512 / RDM",
+    "titleLine1": "Luces LED IP68 SS316L para Piscinas",
+    "titleLine2": "Fuentes Musicales DMX512 y Agua Salada",
+    "description": "Diseñadas para piscinas de agua salada en resorts costeros, fuentes musicales sincronizadas por DMX512 y muelles marinos. Cada unidad pasa prueba neumática de estanqueidad al 100 % e inmersión a presión durante 48 horas.",
+    "primaryCta": "Explorar Catálogo IP68 SS316L",
+    "secondaryCta": "Solicitar Cotización y Esquema",
+    "trust": [
+      {
+        "label": "Prueba Individual 100 %",
+        "desc": "Estanqueidad neumática + 48 h bajo presión"
+      },
+      {
+        "label": "Seguridad 12V/24V DC SELV",
+        "desc": "Conforme a límites IEC 60364-7-702"
+      },
+      {
+        "label": "Acero SS316L Pasivado",
+        "desc": "Aleación con molibdeno para agua salada"
+      }
+    ]
+  },
+  "certifications": {
+    "eyebrow": "Prueba Individual Antihumedad Antes del Envío",
+    "items": [
+      { "name": "IP68", "desc": "IEC 60529 hermeticidad total e inmersión continua" },
+      { "name": "CE", "desc": "Conformidad europea de seguridad y EMC" },
+      { "name": "RoHS", "desc": "Fabricación libre de sustancias restringidas" },
+      { "name": "FCC", "desc": "Compatibilidad electromagnética comercial" },
+      { "name": "ASTM B117", "desc": "Protocolo de niebla salina neutra de 72 horas" },
+      { "name": "SELV DC", "desc": "Diseño de muy baja tensión 12V/24V DC" }
+    ]
+  },
+  "categoriesSection": {
+    "label": "Categorías de Producto",
+    "title": "Diseñadas para Entornos Acuáticos Exigentes",
+    "description": "Tres líneas especializadas en LED subacuático para piscinas hoteleras, fuentes musicales DMX512 e instalaciones costeras de alta salinidad.",
+    "browsePrefix": "Explorar",
+    "viewAllCta": "Ver Todas las Luces IP68 SS316L"
+  },
+  "blueOcean": {
+    "badge": "Línea de Ingeniería Destacada",
+    "title": "Luces SS316L IP68 DMX512 para Fuentes Musicales y Piscinas de Agua Salada",
+    "description": "Las piscinas de cloración salina y las fuentes en resorts costeros enfrentan corrosión por cloruros, corrientes galvánicas y exigencias de sincronización DMX512. Especifique luminarias en SS316L (EN 1.4404) diseñadas para entornos salinos.",
+    "selectionTitle": "¿Cómo seleccionar la luminaria adecuada según su proyecto?",
+    "tableHeaders": ["Escenario de Instalación", "Salinidad del Agua", "Control Recomendado", "Modelo Sugerido"],
+    "tableRows": [
+      ["Fuentes musicales en plazas de resorts costeros (8–12 m)", "Brisa marina / hasta 35 000 ppm", "DMX512-A / RDM (24V DC)", "PLX AquaSync 36W"],
+      ["Piscinas infinitas con cloración salina o agua de mar", "3500–35 000 ppm NaCl", "DMX512 / RDM (12V/24V DC)", "PLX SaltShield 24W"],
+      ["Fuentes coreografiadas de chorro alto con audio", "Agua clorada o costera", "DMX512 44Hz sin parpadeo", "PLX Chorus 27W"]
+    ],
+    "cta": "Solicitar Ficha de Ingeniería Salina y DMX512"
+  },
+  "valueProp": {
+    "label": "Por Qué Poolux",
+    "title": "¿Por qué fallan las luces convencionales bajo el agua?",
+    "description": "Sustituir una luminaria subacuática defectuosa obliga a vaciar la piscina y detener la operación del hotel. Nuestra ingeniería prioriza el aislamiento contra corrosión, el encapsulado total en resina y la verificación individual.",
+    "metrics": [
+      { "value": "100 %", "label": "Prueba Individual de Fugas" },
+      { "value": "48 h", "label": "Inmersión Bajo Presión" },
+      { "value": "SS316L", "label": "Acero Marino EN 1.4404" },
+      { "value": "24 h", "label": "Respuesta Técnica y Oferta" }
+    ],
+    "pillars": [
+      {
+        "title": "Verificación 100 % Antes del Despacho",
+        "description": "Cada luminaria pasa prueba neumática de microfugas y 48 horas en cámara de presión sumergida al doble de la profundidad nominal."
+      },
+      {
+        "title": "Metalurgia Completa en SS316L (EN 1.4404)",
+        "description": "Carcasa, bisel, tornillería, soporte basculante y prensaestopas utilizan acero SS316L para evitar corrosión galvánica en agua clorada o salada."
+      },
+      {
+        "title": "Integración DMX512-A y RDM",
+        "description": "Direccionamiento ANSI E1.11 y regulación PWM de alta frecuencia compatibles con controladores arquitectónicos y secuenciadores de fuentes musicales."
+      },
+      {
+        "title": "Soporte de Cableado y Transformadores",
+        "description": "Nuestro equipo técnico entrega recomendaciones de separación, cálculo de calibre AWG y dimensionamiento de transformadores con cada solicitud."
+      }
+    ]
+  },
+  "ctaSection": {
+    "titleLead": "¿Listo para Especificar",
+    "titleAccent": "su Proyecto Acuático?",
+    "description": "Comparta las dimensiones de su piscina, el número de boquillas o la salinidad del agua. Recibirá propuesta de luminarias, diagrama de cableado y cotización en 24 horas.",
+    "cards": [
+      {
+        "title": "Calculadora de Transformador",
+        "desc": "Calcule la potencia en VA y el calibre de cable de cobre para evitar caídas de tensión en tramos largos.",
+        "btn": "Abrir Catálogo y Calculadoras"
+      },
+      {
+        "title": "Blog Técnico de Ingeniería",
+        "desc": "Consulte guías sobre metalurgia SS316L, seguridad SELV, direccionamiento DMX512 y ensayos IP68.",
+        "btn": "Leer Guías Técnicas"
+      },
+      {
+        "title": "Solicitar Cotización",
+        "desc": "Obtenga un diseño personalizado, diagrama de cableado DMX y oferta comercial en menos de 24 horas.",
+        "btn": "Solicitar Cotización IP68"
+      }
+    ]
+  },
+  "blogSection": {
+    "label": "Recursos Técnicos",
+    "title": "Guías de Ingeniería para Prescriptores",
+    "description": "Documentación técnica sobre resistencia a la corrosión, seguridad eléctrica 12V/24V DC, control DMX512 y protocolos de ensayo IP68.",
+    "readMore": "min de lectura",
+    "viewAll": "Ver Todas las Guías Técnicas",
+    "backToBlog": "Volver al Blog",
+    "keyTakeaways": "Conclusiones Técnicas Clave",
+    "relatedArticles": "Artículos Técnicos Relacionados",
+    "ctaTitle": "¿Necesita asesoramiento técnico para su piscina o fuente?",
+    "ctaDesc": "Envíe las dimensiones y el tipo de agua para recibir listado de equipos, esquema eléctrico y oferta en 24 horas.",
+    "ctaButton": "Solicitar Cotización Técnica"
+  },
+  "productsUi": {
+    "catalogBadge": "Catálogo de Productos",
+    "catalogTitle": "Luminarias LED Subacuáticas Comerciales IP68 SS316L",
+    "catalogAccent": "Piscinas, Fuentes y Sistemas de Agua Salada",
+    "catalogDesc": "Cada equipo supera control neumático al 100 % y 48 horas bajo presión antes del envío. Filtre por aplicación o por nuestra serie de agua salada y DMX512.",
+    "allTab": "Todos los Productos",
+    "blueOceanTab": "Serie Agua Salada y DMX512",
+    "detailsLabel": "Detalles",
+    "warrantyLabel": "garantía",
+    "backToProducts": "Volver a Productos",
+    "inputVoltage": "Tensión de Entrada",
+    "waterproofRating": "Grado de Protección",
+    "material": "Material",
+    "requestQuoteCta": "Solicitar Cotización y Diagrama",
+    "whatsappCta": "WhatsApp Técnico",
+    "tabs": {
+      "specs": "Ficha Técnica",
+      "simulator": "Simulador RGBW",
+      "calculator": "Calculadora de Cableado",
+      "faq": "Preguntas Frecuentes"
+    },
+    "keyFeatures": "Características de Ingeniería",
+    "applications": "Aplicaciones Típicas",
+    "relatedProducts": "Luminarias Relacionadas",
+    "readyToSpecify": "¿Desea especificar",
+    "readyDesc": "Solicite cotización comercial, revisión de espaciado fotométrico y diagrama de cableado en baja tensión en 24 horas.",
+    "specGroups": {
+      "electrical": "Datos Eléctricos y Ópticos",
+      "physical": "Materiales y Estanqueidad",
+      "dimensions": "Dimensiones y Cableado"
+    },
+    "specLabels": {
+      "voltage": "Tensión de Entrada",
+      "wattage": "Potencia",
+      "lumenOutput": "Flujo Luminoso",
+      "beamAngle": "Ángulo de Haz",
+      "controlProtocol": "Protocolo de Control",
+      "colorTemp": "Color / Temperatura",
+      "material": "Aleación de Carcasa",
+      "ipRating": "Protección IP",
+      "salinityRating": "Resistencia a Salinidad",
+      "certifications": "Normas y Ensayos",
+      "warranty": "Garantía",
+      "lifespan": "Vida Útil Estimada",
+      "diameter": "Diámetro Exterior",
+      "height": "Altura del Cuerpo",
+      "cutout": "Hueco de Empotramiento",
+      "centerHole": "Paso Central de Boquilla",
+      "cableLength": "Longitud de Cable Estándar"
+    }
+  },
+  "form": {
+    "title": "Enviar Consulta de Proyecto",
+    "name": "Nombre completo *",
+    "namePlaceholder": "Carlos Mendoza",
+    "company": "Empresa / Organización *",
+    "companyPlaceholder": "Ingeniería Acuática del Caribe",
+    "email": "Correo corporativo *",
+    "emailPlaceholder": "nombre@empresa.com",
+    "emailHint": "Ingrese una dirección de correo corporativo válida.",
+    "phone": "Teléfono / WhatsApp",
+    "phonePlaceholder": "+1 (786) 408-2951",
+    "product": "Modelo o Serie de Interés",
+    "productPlaceholder": "Ej.: PLX AquaSync 36W DMX512 — 40 unidades para fuente",
+    "message": "Detalles del Proyecto *",
+    "messagePlaceholder": "Indique dimensiones de la piscina o fuente, tipo de agua (dulce/salada/mar), tensión (12V/24V DC) y plazo previsto...",
+    "requiredHint": "Este campo es obligatorio.",
+    "submit": "Enviar Consulta — Respuesta en 24 h",
+    "submitting": "Enviando...",
+    "successTitle": "Consulta Registrada",
+    "successDesc": "Gracias por contactarnos. También puede escribirnos directamente a sales@100poollight.com o por WhatsApp al +1 (786) 408-2951."
+  },
+  "quickInquiry": {
+    "triggerLabel": "Consulta Rápida",
+    "title": "Ingeniería Poolux",
+    "subtitle": "Atención directa para piscinas de agua salada y fuentes DMX512",
+    "emailLabel": "Correo Ventas e Ingeniería",
+    "whatsappLabel": "WhatsApp Directo",
+    "formCta": "Abrir Formulario RFQ Completo",
+    "closeLabel": "Cerrar"
+  },
+  "footer": {
+    "brandDesc": "Sistemas LED subacuáticos comerciales IP68 en SS316L para piscinas de agua salada en resorts, fuentes musicales DMX512 e infraestructura marina.",
+    "productsTitle": "Productos",
+    "resourcesTitle": "Recursos",
+    "companyTitle": "Empresa",
+    "links": {
+      "inGround": "Focos Empotrables de Piscina",
+      "fountain": "Fuentes y Efectos de Agua",
+      "marine": "Marinos y Agua Salada",
+      "allProducts": "Todos los Productos",
+      "blog": "Blog Técnico",
+      "wiring": "Diagramas de Cableado",
+      "guides": "Guías de Instalación",
+      "certs": "Normas y Ensayos",
+      "about": "Acerca de Poolux",
+      "factory": "Proceso de Fabricación",
+      "quality": "Control de Calidad",
+      "contact": "Contacto"
+    },
+    "newsletterTitle": "Boletines Técnicos y Novedades DMX512",
+    "newsletterDesc": "Reciba informes sobre ensayos IP68, prevención de corrosión salina y nuevos modelos.",
+    "newsletterPlaceholder": "sales@100poollight.com",
+    "newsletterDone": "Suscrito",
+    "rights": "Poolux Lighting. Todos los derechos reservados.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio"
+  },
+  "pages": {
+    "about": {
+      "badge": "Acerca de Poolux",
+      "title": "Ingeniería y Suministro de",
+      "accent": "Luminarias LED IP68 SS316L",
+      "milestonesTitle": "Enfoque de Ingeniería",
+      "qualityTitle": "Política de Ensayo Unitario sin Muestreo",
+      "qualityDesc": "Cada luminaria Poolux pasa individualmente por prueba neumática de estanqueidad y 48 horas de inmersión bajo presión antes del envío. Ninguna unidad que falle el ensayo es despachada."
+    },
+    "contact": {
+      "badge": "Contacto",
+      "title": "Solicite Cotización y Diagrama",
+      "accent": "para su Proyecto Acuático",
+      "desc": "Indique las dimensiones del vaso, química del agua y requisitos DMX512. Recibirá propuesta de luminarias, cálculo de transformadores y oferta en 24 horas.",
+      "infoTitle": "Canales de Contacto Directo",
+      "emailLabel": "Correo Electrónico",
+      "whatsappLabel": "WhatsApp / Línea Directa",
+      "whatsappAction": "Escribir por WhatsApp",
+      "locationLabel": "Base de Fabricación",
+      "hoursLabel": "Horario de Ingeniería",
+      "hoursValue": "Lun–Sáb: 08:00 – 18:00 (UTC+8)",
+      "urgentTitle": "¿Licitación o Proyecto Urgente?",
+      "urgentDesc": "Escriba a nuestro equipo por WhatsApp (+1 (786) 408-2951) o correo sales@100poollight.com para atención el mismo día."
+    },
+    "factory": {
+      "badge": "Proceso Productivo",
+      "title": "Fabricación en SS316L y Validación IP68",
+      "desc": "Mecanizado CNC en acero inoxidable SS316L, ensamblaje SMT automatizado, encapsulado en resina al vacío y verificación individual en cámara de presión.",
+      "ctaTitle": "¿Necesita Muestras o Documentación de Licitación?",
+      "ctaDesc": "Solicite unidades de muestra, certificados de material SS316L y protocolos de prueba IP68 para su expediente técnico.",
+      "ctaBtn": "Solicitar Muestra y Documentación"
+    },
+    "quality": {
+      "badge": "Control de Calidad",
+      "title": "Validación Individual IP68 y Resistencia Salina",
+      "desc": "Verificamos el acero SS316L en recepción, inspeccionamos cada luminaria terminada contra microfugas neumáticas y ejecutamos 48 horas de inmersión a presión."
+    },
+    "certificates": {
+      "badge": "Normas y Ensayos",
+      "title": "Cumplimiento Internacional y Protocolos",
+      "desc": "Las luminarias Poolux se diseñan y prueban conforme a IEC 60529 IP68, CE, RoHS, FCC, niebla salina ASTM B117 y seguridad SELV 12V/24V DC.",
+      "footerNote": "Copias de informes de ensayo disponibles para licitaciones comerciales calificadas."
+    },
+    "resources": {
+      "badge": "Biblioteca Técnica",
+      "title": "Diagramas de Cableado, DMX512 y",
+      "accent": "Guías de Instalación",
+      "desc": "Documentación técnica para ingenieros MEP hoteleros, instaladores de fuentes y arquitectos paisajistas que especifican luminarias IP68 SS316L.",
+      "requestBtn": "Solicitar Documento",
+      "footerNote": "¿Necesita un diagrama eléctrico a medida para su piscina o fuente musical?"
+    }
+  }
+}
