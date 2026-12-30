@@ -309,7 +309,7 @@ export function ProductDetailView({ locale, slug }: ProductDetailViewProps) {
                     fill
                     priority
                     sizes="(max-width: 1024px) 100vw, 50vw"
-                    className="object-contain p-4"
+                    className="object-cover"
                   />
                 </div>
                 <div className="mt-4 grid grid-cols-2 gap-3">
@@ -326,7 +326,7 @@ export function ProductDetailView({ locale, slug }: ProductDetailViewProps) {
                         }
                         fill
                         sizes="(max-width: 1024px) 50vw, 25vw"
-                        className="object-contain p-2"
+                        className="object-cover"
                       />
                     </div>
                   ))}
