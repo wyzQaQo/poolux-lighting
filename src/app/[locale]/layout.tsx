@@ -11,8 +11,6 @@ import { getMessages } from "@/lib/messages";
 import "../globals.css";
 
 // 严格禁用未声明语种（确保 /zh 等非法语种直接返回 404）
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return NON_DEFAULT_LOCALES.map((locale) => ({ locale }));
 }
