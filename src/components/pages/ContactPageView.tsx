@@ -62,7 +62,7 @@ export function ContactPageView({ locale }: ContactPageViewProps) {
     {
       icon: MapPin,
       label: t.locationLabel,
-      value: "LED Lighting Industrial Zone, Zhongshan, Guangdong, China",
+      value: "Zhongshan, Guangdong, China — Global OEM & Export Dispatch",
       href: undefined,
       ltr: false,
     },
