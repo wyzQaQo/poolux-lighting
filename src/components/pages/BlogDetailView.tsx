@@ -23,6 +23,7 @@ import {
   type Locale,
 } from "@/lib/i18n";
 import { getMessages } from "@/lib/messages";
+import { LinkedText } from "@/components/shared/LinkedText";
 
 interface BlogDetailViewProps {
   locale: Locale;
@@ -160,16 +161,22 @@ export function BlogDetailView({ locale, slug }: BlogDetailViewProps) {
 
               {/* 真实工程技术正文 */}
               <div className="space-y-8 text-base leading-relaxed text-white/75">
-                <p className="text-lg text-white/80">{post.excerpt}</p>
+                <p className="text-lg text-white/80">
+                  <LinkedText slug={post.slug} locale={locale} para="p1" text={post.excerpt} />
+                </p>
 
-                {post.sections?.map((sec) => (
+                {post.sections?.map((sec, secIdx) => (
                   <section key={sec.heading} className="space-y-4">
                     <h2 className="text-2xl font-bold text-white">
                       {sec.heading}
                     </h2>
                     {sec.paragraphs.map((para, pIdx) => (
                       <p key={pIdx} className="text-white/70">
-                        {para}
+                        {secIdx === 0 && pIdx === 0 ? (
+                          <LinkedText slug={post.slug} locale={locale} para="p2" text={para} />
+                        ) : (
+                          para
+                        )}
                       </p>
                     ))}
                     {sec.bullets && sec.bullets.length > 0 && (

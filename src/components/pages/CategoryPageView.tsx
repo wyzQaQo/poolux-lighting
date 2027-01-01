@@ -25,6 +25,7 @@ import {
 } from "@/lib/data";
 import { getAbsoluteUrl, localizePath, type Locale } from "@/lib/i18n";
 import { getMessages } from "@/lib/messages";
+import { LinkedText } from "@/components/shared/LinkedText";
 import type { ProductCategory } from "@/lib/types";
 
 interface CategoryPageViewProps {
@@ -161,7 +162,7 @@ export function CategoryPageView({
                 {category.name}
               </h1>
               <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/60 md:text-lg">
-                {category.description}
+                <LinkedText slug={category.slug} locale={locale} para="desc" text={category.description} />
               </p>
 
               <div className="relative mt-8 aspect-[16/9] w-full max-w-4xl overflow-hidden rounded-2xl border border-white/10">
