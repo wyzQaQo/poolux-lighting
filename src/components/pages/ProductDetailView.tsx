@@ -34,6 +34,7 @@ import {
   type Locale,
 } from "@/lib/i18n";
 import { getMessages } from "@/lib/messages";
+import { LinkedText } from "@/components/shared/LinkedText";
 
 interface ProductDetailViewProps {
   locale: Locale;
@@ -254,9 +255,11 @@ export function ProductDetailView({ locale, slug }: ProductDetailViewProps) {
                 <h1 className="text-3xl font-bold tracking-tight text-white md:text-4xl lg:text-5xl">
                   {product.name}
                 </h1>
-                <p className="mt-2 text-lg text-[#38BDF8]">{product.tagline}</p>
+                <p className="mt-2 text-lg text-[#38BDF8]">
+                  <LinkedText slug={product.slug} locale={locale} para="tag" text={product.tagline} />
+                </p>
                 <p className="mt-4 max-w-xl text-base leading-relaxed text-white/65">
-                  {product.description}
+                  <LinkedText slug={product.slug} locale={locale} para="desc" text={product.description} />
                 </p>
 
                 <div className="mt-8 grid grid-cols-3 gap-3">
