@@ -22,6 +22,8 @@ import {
 } from "lucide-react";
 import { CONTACT_EMAIL, localizePath, type Locale } from "@/lib/i18n";
 import { getMessages } from "@/lib/messages";
+import { TrustLinkedText } from "@/components/shared/TrustLinkedText";
+import { RESOURCE_DOC_TARGETS } from "@/lib/internal-links-trust";
 
 interface SecondaryViewProps {
   locale: Locale;
@@ -70,7 +72,7 @@ export function FactoryPageView({ locale }: SecondaryViewProps) {
               {t.title}
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/60 md:text-lg">
-              {t.desc}
+              <TrustLinkedText paragraph="factory.desc" locale={locale} text={t.desc} />
             </p>
           </FadeContent>
         </div>
@@ -101,7 +103,9 @@ export function FactoryPageView({ locale }: SecondaryViewProps) {
       <section className="border-t border-white/10 py-16">
         <div className="mx-auto max-w-3xl px-4 text-center md:px-8">
           <h2 className="text-2xl font-bold text-white">{t.ctaTitle}</h2>
-          <p className="mt-3 text-white/60">{t.ctaDesc}</p>
+          <p className="mt-3 text-white/60">
+            <TrustLinkedText paragraph="factory.ctaDesc" locale={locale} text={t.ctaDesc} />
+          </p>
           <div className="mt-6 flex justify-center">
             <Link
               href={localizePath(locale, "/contact")}
@@ -165,7 +169,7 @@ export function QualityPageView({ locale }: SecondaryViewProps) {
               {t.title}
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/60 md:text-lg">
-              {t.desc}
+              <TrustLinkedText paragraph="quality.desc" locale={locale} text={t.desc} />
             </p>
           </FadeContent>
         </div>
@@ -213,7 +217,7 @@ export function CertificatesPageView({ locale }: SecondaryViewProps) {
               {t.title}
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/60 md:text-lg">
-              {t.desc}
+              <TrustLinkedText paragraph="certificates.desc" locale={locale} text={t.desc} />
             </p>
           </FadeContent>
         </div>
@@ -233,7 +237,9 @@ export function CertificatesPageView({ locale }: SecondaryViewProps) {
                   <h2 dir="ltr" className="mb-2 text-lg font-semibold text-white">
                     {cert.name}
                   </h2>
-                  <p className="text-sm text-white/60">{cert.desc}</p>
+                  <p className="text-sm text-white/60">
+                    <TrustLinkedText paragraph={`cert${i}`} locale={locale} text={cert.desc} />
+                  </p>
                 </div>
               );
             })}
@@ -241,7 +247,11 @@ export function CertificatesPageView({ locale }: SecondaryViewProps) {
 
           <div className="mt-12 text-center">
             <p className="text-sm text-white/55">
-              {t.footerNote}{" "}
+              <TrustLinkedText
+                paragraph="certificates.footerNote"
+                locale={locale}
+                text={t.footerNote}
+              />{" "}
               <Link
                 href={localizePath(locale, "/contact")}
                 className="text-[#38BDF8] underline underline-offset-2"
@@ -298,7 +308,7 @@ export function ResourcesPageView({ locale }: SecondaryViewProps) {
               </span>
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/60 md:text-lg">
-              {t.desc}
+              <TrustLinkedText paragraph="resources.desc" locale={locale} text={t.desc} />
             </p>
           </FadeContent>
         </div>
@@ -307,7 +317,7 @@ export function ResourcesPageView({ locale }: SecondaryViewProps) {
       <section className="py-16">
         <div className="mx-auto max-w-7xl px-4 md:px-8">
           <div className="grid gap-6 md:grid-cols-2">
-            {docs.map((doc) => (
+            {docs.map((doc, i) => (
               <div
                 key={doc.title}
                 className="rounded-2xl border border-white/10 bg-white/[0.02] p-6 md:p-8"
@@ -318,7 +328,7 @@ export function ResourcesPageView({ locale }: SecondaryViewProps) {
                 </h2>
                 <p className="mb-5 text-sm text-white/60">{doc.desc}</p>
                 <Link
-                  href={localizePath(locale, "/contact")}
+                  href={localizePath(locale, RESOURCE_DOC_TARGETS[i] || "/products")}
                   className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/[0.03] px-4 py-2 text-sm font-medium text-white hover:bg-white/10"
                 >
                   <span>{t.requestBtn}</span>
@@ -328,7 +338,11 @@ export function ResourcesPageView({ locale }: SecondaryViewProps) {
             ))}
           </div>
           <div className="mt-12 text-center text-sm text-white/55">
-            {t.footerNote}{" "}
+            <TrustLinkedText
+              paragraph="resources.footerNote"
+              locale={locale}
+              text={t.footerNote}
+            />{" "}
             <Link
               href={localizePath(locale, "/contact")}
               className="text-[#38BDF8] underline underline-offset-2"

@@ -3,6 +3,7 @@ import { FadeContent } from "@/components/shared/FadeContent";
 import { Shield, Cpu, Anchor, Wrench, Send } from "lucide-react";
 import { localizePath, type Locale } from "@/lib/i18n";
 import { getMessages } from "@/lib/messages";
+import { TrustLinkedText } from "@/components/shared/TrustLinkedText";
 
 interface AboutPageViewProps {
   locale: Locale;
@@ -29,7 +30,7 @@ export function AboutPageView({ locale }: AboutPageViewProps) {
               </span>
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/60 md:text-lg">
-              {msg.footer.brandDesc}
+              <TrustLinkedText paragraph="about.intro" locale={locale} text={msg.footer.brandDesc} />
             </p>
           </FadeContent>
         </div>
@@ -78,7 +79,11 @@ export function AboutPageView({ locale }: AboutPageViewProps) {
                     {pillar.title}
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-white/60">
-                    {pillar.description}
+                    <TrustLinkedText
+                      paragraph={`about.pillar${i}`}
+                      locale={locale}
+                      text={pillar.description}
+                    />
                   </p>
                 </div>
               );
@@ -91,7 +96,9 @@ export function AboutPageView({ locale }: AboutPageViewProps) {
         <div className="mx-auto max-w-3xl px-4 text-center md:px-8">
           <Shield className="mx-auto mb-4 h-10 w-10 text-[#38BDF8]" aria-hidden="true" />
           <h2 className="text-2xl font-bold text-white">{t.qualityTitle}</h2>
-          <p className="mt-4 text-white/60">{t.qualityDesc}</p>
+          <p className="mt-4 text-white/60">
+            <TrustLinkedText paragraph="about.qualityDesc" locale={locale} text={t.qualityDesc} />
+          </p>
           <div className="mt-6 flex justify-center">
             <Link
               href={localizePath(locale, "/contact")}
